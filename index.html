@@ -121,6 +121,18 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .meta{margin-top:auto;font-size:14px;font-weight:600;color:light-dark(#8a1a3e,#f0a9bf)}
 @media(max-width:700px){.art.feat{flex-direction:column}.art.feat .cover{min-height:160px}.art.feat h4{font-size:21px}}
 @media (prefers-reduced-motion:reduce){.art{transition:none}}
+.board{background:light-dark(#efe6e9,#1d0f15)}
+.pins{columns:4 200px;column-gap:18px}
+.pin{break-inside:avoid;margin:0 0 20px;background:#fff;padding:9px 9px 26px;border-radius:3px;box-shadow:0 6px 16px #0003;transform:rotate(var(--r));transition:transform .2s}
+.pin:hover{transform:rotate(0) scale(1.02)}
+.pbtn{display:block;padding:0;border:0;background:none;cursor:zoom-in;width:100%}.pbtn:focus-visible{outline:3px solid #b23a62;outline-offset:3px}
+.pin img{display:block;width:100%;height:auto;border-radius:1px}
+@media(max-width:600px){.pins{columns:2;column-gap:12px}.pin{padding:6px 6px 18px;margin-bottom:14px}}
+.lb{position:fixed;inset:0;z-index:50;background:#0b0508ee;display:flex;align-items:center;justify-content:center;padding:20px}
+.lb[hidden]{display:none}.lb img{max-width:92vw;max-height:86vh;border:8px solid #fff;border-radius:3px;box-shadow:0 10px 40px #000a}
+.lbx,.lbn{position:absolute;border:0;background:#ffffff22;color:#fff;font-size:34px;width:52px;height:52px;border-radius:50%;cursor:pointer;line-height:1}
+.lbx{top:16px;right:16px}.lbp{left:12px}.lbnx{right:12px}.lbn{top:50%;transform:translateY(-50%)}
+@media (prefers-reduced-motion:reduce){.pin{transition:none}}
 .photo{display:block;width:100%;height:auto;border-radius:18px;object-fit:cover}
 .split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:start}
 @media(max-width:760px){.split{grid-template-columns:1fr}.pf{max-width:300px}}
@@ -207,7 +219,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="sitenav"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="menulbl">Menu</span></button>
   <nav aria-label="Sections" id="sitenav">
     <a href="#details" class="t-details">Details</a>
-    <div class="grp t-story"><a href="#story">Her story</a><div class="sub"><a href="#reporting">Her reporting</a><a href="#next">What's next</a></div></div>
+    <div class="grp t-story"><a href="#story">Her story</a><div class="sub"><a href="#photos">Photos</a><a href="#reporting">Her reporting</a><a href="#next">What's next</a></div></div>
     <a href="#guests" class="t-gift">Gift details</a>
     <div class="grp t-cele"><a href="#celebrate">Celebrate her</a><div class="sub"><a href="#messages">Messages</a></div></div>
     <div class="grp t-rsvp"><a href="#rsvp">RSVP</a><div class="sub"><a href="#visit">Plan your visit</a><a href="#map">Map</a></div></div>
@@ -303,6 +315,15 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
       </div>
     </div>
   </div>
+</section>
+
+<section id="photos" class="band board">
+  <div class="wrap">
+    <h2>Through the years</h2>
+    <p class="lead">From birthday crowns and dance recitals to homecoming court and the cap and gown. Tap any photo to see it bigger.</p>
+    <div class="pins"><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn" data-i="0"><img src="img/board/p01.jpg" alt="Zania through the years, photo 1" width="582" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn" data-i="1"><img src="img/board/p02.jpg" alt="Zania through the years, photo 2" width="700" height="892" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn" data-i="2"><img src="img/board/p03.jpg" alt="Zania through the years, photo 3" width="720" height="524" loading="lazy"></button></figure><figure class="pin" style="--r:2deg"><button type="button" class="pbtn" data-i="3"><img src="img/board/p04.jpg" alt="Zania through the years, photo 4" width="720" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:3deg"><button type="button" class="pbtn" data-i="4"><img src="img/board/p05.jpg" alt="Zania through the years, photo 5" width="608" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn" data-i="5"><img src="img/board/p06.jpg" alt="Zania through the years, photo 6" width="698" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn" data-i="6"><img src="img/board/p07.jpg" alt="Zania through the years, photo 7" width="720" height="871" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn" data-i="7"><img src="img/board/p08.jpg" alt="Zania through the years, photo 8" width="693" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:-3deg"><button type="button" class="pbtn" data-i="8"><img src="img/board/p09.jpg" alt="Zania through the years, photo 9" width="540" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:2deg"><button type="button" class="pbtn" data-i="9"><img src="img/board/p10.jpg" alt="Zania through the years, photo 10" width="719" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn" data-i="10"><img src="img/board/p11.jpg" alt="Zania through the years, photo 11" width="697" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:-3deg"><button type="button" class="pbtn" data-i="11"><img src="img/board/p12.jpg" alt="Zania through the years, photo 12" width="703" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn" data-i="12"><img src="img/board/p13.jpg" alt="Zania through the years, photo 13" width="719" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:1.5deg"><button type="button" class="pbtn" data-i="13"><img src="img/board/p14.jpg" alt="Zania through the years, photo 14" width="719" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn" data-i="14"><img src="img/board/p15.jpg" alt="Zania through the years, photo 15" width="693" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn" data-i="15"><img src="img/board/p16.jpg" alt="Zania through the years, photo 16" width="572" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn" data-i="16"><img src="img/board/p17.jpg" alt="Zania through the years, photo 17" width="540" height="960" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn" data-i="17"><img src="img/board/p18.jpg" alt="Zania through the years, photo 18" width="720" height="515" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn" data-i="18"><img src="img/board/p19.jpg" alt="Zania through the years, photo 19" width="720" height="540" loading="lazy"></button></figure><figure class="pin" style="--r:-3deg"><button type="button" class="pbtn" data-i="19"><img src="img/board/p20.jpg" alt="Zania through the years, photo 20" width="540" height="960" loading="lazy"></button></figure></div>
+  </div>
+  <div class="lb" id="lb" hidden><button type="button" class="lbx" aria-label="Close">×</button><button type="button" class="lbn lbp" aria-label="Previous photo">‹</button><img id="lbimg" alt=""><button type="button" class="lbn lbnx" aria-label="Next photo">›</button></div>
 </section>
 
 <section id="reporting" class="band" style="padding-top:0">
@@ -521,7 +542,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"BRluIYNE4BPjkoPR1D2FLg==","iv":"HAkHuu/V1nbijbFB","iter":250000,"ct":"WX2eyWlMIk+hFRQEbPWZ2fw6QlDD4Caru+n/2au89zntXdQWu01e7s7ugtM/xKFmn9Sg16XYZD6LSp8likyCVcILbV6UDos0zp5hoqbVogR2NRn/HqlPqTu1A8esC1PyN18jz7vPlkbdUEgo4OWucXeGvMv/yLcU0KimQ26BJBhxwLw/+IURsrTg9rvFlVVDHMdplJiZwAf5VeivjSJlWhlWaGzF5yR8V/UqL52jr8c9ThPwneR36YX9Mz0EUU8Obaz4GNZ1BwPMe8mHGJfnL0P5O1meX7AAJeD2fT2p0F3Xdm6lBYlBbv9qve0RvFg5SP66qJCe6buyQ0TGrhq/jjK6du8FOBSxkkfNdWc0ZU2igdIn/mReapYGCLURnE1tn6xG4U7gJbKqbmN552nXFZW7imgWx+tuYdoRAJUDNLdE2lkvpW8ORDqtxpQMBTjuINt13L7E0gMEvqxtZ1uhs2lAD1uYSMMshPbFW2/YfStMFKlFeVkl2rUCgpE71G5MQOt0WSL7VfY2OD0bSa2560yoJIRcMl62lTrcP391RKNjkIP4GwBxQ0CjH083n7TdzIMt4skrC1UUgb9ifU+w1hJShi5jfent2mgslzssCsk/aGcUvnLPdhC5vySXRAa/XHeGFHYTEzk9FDGhBMlEHINozpEXM92wUeGXFT2F+22MLdUjU88LGao9x/m1FTO1uiyjWpIDoMwtnCt6CGtvLv5XSOM="};
+const ENC = {"salt":"CQn065SLDjLya7aNPwXGNA==","iv":"1S56qMRH+qNbn+nQ","iter":250000,"ct":"Axl26RydLRX850e+hAG83W6xdpRnUrsX6D8HRvweC1Y77l2+4wUL4wlXalfxDCBji8h6nvn7Zpr9PmsKXeMYVkdg6KpfrC9/pMgfwmvqQV8jGN5e535bMPhgwgwfYr+CWfpAdKtlZrtF7D57jrfGb1eGcfDl+5tSBJKI7oPr8Jayo4HWJcpSDh3obscD4qxW/QT5RrQYkf94SHiANE/3eQ0YFJ40G0xR6Cy0Fq1cTBTn6I5YQX6WZ5zO1DUm+ysJ01304WDVLMXzt8GTBg28qoJo5A27o8qETprYEUv43talfm7n21iXhp5FlVme7a6cT3avmqjCV044UkoDhNOkLHKwsJYtZQOyZ6yGIHGrLGGmimI03Z/8cD0gz0kog5ovk2sbQDhZmO2rqSKMcVAtUyyaMW6ejWzT/HJYm3rS31Ylq8Phd1Hu3f8w4qz2yQidshHG/AwXdKTrOi4agfGJfM7e5kXhro76O9aXROK+aVuN3280Xtw2U8nEbJ5rkk5PuKC1gdDEp3ydLAo4Yc+cIDigl5G2O6sxGllVvTzOJSEZ52GBco8y9zMlGMoUd198ILuTdAS8MyN8II0aUL5TLSh+QENmDAjQdzjJhixA4xugJ5MTSv9OK4UjKRFrbsOMcNLzDZJUpItjpzZDJt+9N7o50Cll5l9K57vnf6Wa5cXe8LpLpqE7E/3iCxsdoiHvKiKu9V0wAnBlOYAHX93uINPBids="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
@@ -603,6 +624,21 @@ document.addEventListener("click", e => {
   e.preventDefault(); touched = true;
   t.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
 });
+
+{
+  const lb=document.getElementById("lb"), im=document.getElementById("lbimg");
+  const imgs=[...document.querySelectorAll(".pin img")]; let cur=0;
+  const show=i=>{cur=(i+imgs.length)%imgs.length; im.src=imgs[cur].src; im.alt=imgs[cur].alt; lb.hidden=false; document.body.style.overflow="hidden";};
+  const hide=()=>{lb.hidden=true; document.body.style.overflow="";};
+  document.querySelectorAll(".pbtn").forEach(b=>b.addEventListener("click",()=>show(+b.dataset.i)));
+  lb.querySelector(".lbx").addEventListener("click",hide);
+  lb.querySelector(".lbp").addEventListener("click",e=>{e.stopPropagation();show(cur-1)});
+  lb.querySelector(".lbnx").addEventListener("click",e=>{e.stopPropagation();show(cur+1)});
+  lb.addEventListener("click",e=>{if(e.target===lb)hide()});
+  addEventListener("keydown",e=>{if(lb.hidden)return; if(e.key==="Escape")hide(); if(e.key==="ArrowLeft")show(cur-1); if(e.key==="ArrowRight")show(cur+1);});
+  let sx=0; lb.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx; if(Math.abs(d)>40) show(cur+(d<0?1:-1));});
+}
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function unlock(pw){
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
