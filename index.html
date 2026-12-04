@@ -505,7 +505,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"24Q58lRMX5JdYJ7WwBX/pg==","iv":"+9f9IBObz0woOOIq","iter":250000,"ct":"+N1wqQYSudgD8WK8C8TVvQLjWP7Zc19NcNXeg+vAVJk3RKlvvFw8LkLzpkpRSxKh9d3AfdbyU2c8yZqLPkj4PSG8/6zagHGwdsCAYhdlSt4acbyAYTbhcSioVPCmtoMQB/NAcOyXGqffBdEiOns3dBs9VoH0FiFZg0je9Gtk3AqJcEMrO7QsKdryoPTUq3c+uxmp34akKsNsrbbA9SvQjGoPbZxIbN5quD9aZSvP8Pa9zdPxI2KUualfu+RqvFkEq5566OzJUh1NCUKcBTcAyx3X0L+BQnhIv3cjXiB/ww0eX+e5RZUp1Aigmaobis9QIvBaOa4WIlfexdAoCWtgfqeHP48Ng9cj95v6YEewK8vCgIAgd5fDxEeOgFNNZjwvi8zRhrJ8dQkQkL8y7pPVPdzqIUKwpU2cmm2w1taJBCQMrc6gtVPbbRPGyvBrHIvmuuFq7O+FSxhNhmE7lFLE0n+o4Yct0fLW9DeBAAcivjeJWg3lqjPYtE0Mqv3KwDFYb7b6P9VsNjX4MjetBd1/do14UmOdV822K2TFUdroDQmHkQyBPKI9NBPcyTJaKyZIM6HGrsJXrropkNXG0CPQraqrH8S3dHxz5mmXEgAQ2rNgWlrWtEaWwmFkfVc6Ey4LEBJeyIsmJnYL/dAjvKrqXtg617mnazBeXo/LqdBjl1HXry0wt1/qKW8O0P+LbLesXBLrosE0zZUqm0pEwSODPWzhPcw="};
+const ENC = {"salt":"AafrtOgjm3uSyA8Rm8swAA==","iv":"zII2oJ2pDK7+A2KN","iter":250000,"ct":"vYfOeiHPWnLzxi/N0Wtc38UD2lOtWVqk+WH6yUePqzt9xsaiXuNRd/zO8vg2f+U4WKZgnXEPeY+YgUikRpUbS5DkEr1kxzk8MdRmQfcsXCVbgv/nAKEMaMWCtbsbkMczMZNzD/qyg3WjXev3tc8vacrcvowNrz13JHWYFhcchsnm3dfb39u/A0XxLwSp05cRKvc2XCZIK5EgBQ6IsTiSpOIQM7lQr3vobIq+/zRCjqK1FTtz4GpAdInmQva3W2Nd9I5Vvdf+enawGFeTu2o2hEmY/CLO1QgfkTQ6I+YTDBtX0zo4TMwwqcw0VeFt0hntqW0bD/WdGTz3gI7OcBKaPoe2nYrZYF1ZrVMP+SwHJxTlNaPX8GGRoMKzNrqlTRPMUpE4k0MUAOQDZewwiCLqbUX3g6/k0Tv7wkTNiuqR+akL4eyedw+fQIA25+jCXgBCTG1VcJlyiGx4iJwqHja1zsrgvsXpKWURS/y/ZMuRu6m4LRcrAYuUEYKm3fngnWIILdXEyO2Ssc/hEkq2b4I5RN2CP2UkyhdsdHgzvQDIYlwS33RV0fVEiqEZK2gPJ36w1i19WPidqPv/GPDIVQacvPCiapn2s5P/+NS3FKU+BYdE03MlI5ny0IPSDagL5CxN5LnFwKxV03FM7oyBZlbkLqW3ryPNmqcKA09NqMHdapUEOHzNL2xwoLdPZmF8z3fb0Pi/n/fvVvGDn5cpxCUqoCEXP5s="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
@@ -554,6 +554,22 @@ const top = document.querySelector(".top"), mb = document.getElementById("menubt
 mb.addEventListener("click", () => { const o = top.classList.toggle("open"); mb.setAttribute("aria-expanded", o); document.getElementById("menulbl").textContent = o ? "Close" : "Menu"; });
 document.getElementById("sitenav").addEventListener("click", e => { if (e.target.closest("a")) { top.classList.remove("open"); mb.setAttribute("aria-expanded","false"); document.getElementById("menulbl").textContent = "Menu"; } });
 
+
+try { history.scrollRestoration = "manual"; } catch {}
+let touched = false;
+["wheel","touchstart","keydown","mousedown"].forEach(ev => addEventListener(ev, () => { touched = true; }, {passive:true, once:true}));
+const toTop = () => { if (!touched) scrollTo(0, 0); };
+if (location.hash) { try { history.replaceState(null, "", location.pathname + location.search); } catch {} }
+toTop();
+addEventListener("load", () => { toTop(); setTimeout(toTop, 800); setTimeout(toTop, 2000); });
+document.querySelectorAll("iframe").forEach(f => f.addEventListener("load", toTop));
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const id = a.getAttribute("href").slice(1); const t = id && document.getElementById(id);
+  if (!t) return;
+  e.preventDefault(); touched = true;
+  t.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+});
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function unlock(pw){
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
@@ -564,7 +580,6 @@ async function unlock(pw){
 function show(html){
   $("private").innerHTML = html; $("lockbox").hidden = true;
   const t = $("travel"); if (t) wire(t, "Travel plans: Zania's Graduation");
-  if (location.hash === "#map") setTimeout(()=>{ const m=$("map"); if (m) m.scrollIntoView({behavior:"smooth"}); }, 100);
 }
 $("lockf").addEventListener("submit", async e => {
   e.preventDefault(); $("err").textContent = "";
