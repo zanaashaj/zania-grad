@@ -151,6 +151,7 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .pad{margin-top:24px;height:min(80vh,640px);border-radius:18px;overflow:hidden;background:#fff}.pad iframe{width:100%;height:100%;border:0;display:block}
 .otrintro{max-width:760px;margin:0 0 26px;padding:20px 22px;border-left:4px solid var(--m);background:var(--card);border-radius:0 16px 16px 0}.otrintro p{margin:.5em 0 0}.otrintro h3{margin:0}
 .nextlist{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.nextlist li{padding:16px 18px;border-radius:16px;background:#ffffff14;border:1px solid #ffffff2e}.nextlist b{display:block;font:700 19px "Playfair Display",serif;color:#fff}.nextlist span{display:block;margin-top:4px;color:#f0dce2;font-size:15px}
+.amts .btn{min-width:64px}
 .support{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:24px;padding:20px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
 .appcard{display:flex;gap:18px;align-items:flex-start}.appcard>img{flex:none;border-radius:16px}@media(max-width:600px){.appcard{flex-direction:column}}
 .live{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;margin-top:18px}.live iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -298,8 +299,11 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <a class="art" href="https://off-the-record.ghost.io/from-1-billion-to-wall-street-inside-anthropics-explosive-growth/"><div class="cover c3"><img src="https://storage.ghost.io/c/75/20/75200448-710a-4aea-b11c-f1f6579cd4fa/content/images/2026/11/istockphoto-2163792349-612x612.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="tag">Business</span><span class="otr">Off the Record</span></div><div class="ab"><h4>From $1 Billion to Wall Street: Inside Anthropic's Explosive Growth</h4><p>How the AI company grew fast enough to go public.</p><span class="meta">Nov 20, 2026 · Read the story →</span><span class="by">Written by Zania Johnson</span></div></a>
     </div>
     <div class="support">
-      <div><h3 style="margin:0 0 4px">Support independent reporting</h3><p class="note" style="margin:0">Off the Record is free to read. A $5 tip on Cash App ($zania11) helps Zania keep reporting on Houston.</p></div>
-      <div class="btns"><a class="btn" href="https://cash.app/$zania11/5" style="background:var(--m);color:#fff">Donate $5 on Cash App</a><a class="btn" href="https://off-the-record.ghost.io/#/portal/signup">Subscribe free</a></div>
+      <div><h3 style="margin:0 0 4px">Support independent reporting</h3><p class="note" style="margin:0">Off the Record is free to read. Any donation or gift, big or small, helps Zania keep reporting on Houston. Pick an amount to send on Cash App ($zania11), or choose your own.</p></div>
+      <div class="btns amts">
+        <a class="btn" href="https://cash.app/$zania11/5">$5</a><a class="btn" href="https://cash.app/$zania11/10">$10</a><a class="btn" href="https://cash.app/$zania11/20">$20</a><a class="btn" href="https://cash.app/$zania11/50">$50</a><a class="btn" href="https://cash.app/$zania11" style="background:var(--m);color:#fff">Any amount</a>
+      </div>
+      <p class="note" style="margin:0;flex-basis:100%">Prefer Zelle or Apple Cash? See <a href="#guests">gift details</a>. You can also <a href="https://off-the-record.ghost.io/#/portal/signup">subscribe free</a> to get her new stories.</p>
     </div>
   </div>
 </section>
@@ -491,7 +495,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"u9rh4/nFt72Qjo/H8IT4qw==","iv":"41GxsiPK3aQAnWn0","iter":250000,"ct":"h+1W45MIlhpENJRJWTcy5FdCnW4hXVFdBnFRs59/GtadzlVQnxknmEqYBlA/YHlheKccp713Dk8pCl4UHLVlsSrQuJVLsagQN5Z49cU0OCQhz2z7CHgOcFdXkvKNNo9C1NQE0QognrV9Jye8TxQCorc/1BCsFH/7WC09EmVDCuRsjIPSKDvNL1ldVZybrfmbxVLMqHcVs8AinZMX+QR01We5W0tRJBrkEYldNHOI2DrF0y9THi9rDSbsJ4cY7xiclhSOceJtz5sCIm2QE3bg9gEwnaxNh96h4ao8pmYYQSCtqhA2363D0FQk5N/WeY+Vxv1cOkUjuggHtpn9pX7gtepQkubvseXicXU/pd1BCuxgJBhbyTHQlkvtY5r3t/pk9P8H0lg0eN3q0i67ETE4knLKzqFGH1jYr8z64YqO5Pf5IyE46n3+bTym2/Fnv1Yuz2yoNbKjXqOyGpt+OCrjChA6ltsGuKXCbzTjgIi2ui2t4FpWOarq74nguAerB425Op19SmaOLXTsaW78VbxxecDhWmtKYOkXW7YPZsaScE8e+Z/xH1s+T+rX++PTRy7gVgR0Od7sb5XsiFSNkFjys7a3BcGU6jx1SNy/4oehfRGB+P1az7QI0tWdy4QFtaCMQI2haQhyqYmWYKKv/zhzcp0hlWy/QteShFi8Mpr6QbrkOOOEWT9a8H02YnbGI1EE0/MBwzVhj/esIwT4aKxybJZc2cA="};
+const ENC = {"salt":"Vh4AU/G229XqTWV2s3QMgw==","iv":"QzIJ7AfIQD4fOsmp","iter":250000,"ct":"/lIynSR/svOLvRlLdZH4C0+WmDom7NQtNQICEZ4ddytJP1WzmBZ0/kW5b05jqK7rA5PnoqmDNBlBoCi/hh5ijMbEdeM32c3BYBQxLVu11HGPTSE5kAzKfBxga5NP0Mxiq9HXcyQUe8tosNDyP6aOvDhbUC2HkK3jmdfR1GgGyljQ/HKRKAD/lOyEB8OpjRpaLOufCQxA3wKGhEh/QREEAkJ4Wnqt3vp2DwwaWWRe2xIc0ioUFuAvpyqAqVJKSfJBo1iBryl78S/kUe+YoOmcwiS1QpD30K16YGFtne63qIW3u7ao3GzMzEbKDvFi8XLj32cT2QU35HUmS+uGS+GXWP+yoCk9Jaia6s+o96BRLbKeSmUL1489dDiAsSvN2jiAfalyiwF58olxoy1tbiR8qNJXbqpaHces2BKDeZAeI0dcC0cae5Wrij6fjxC5qB+RKyF3Zf5q4FEXuu/dEPpM+sBEEry7N98qWk1Q5wPIuu9UXs4EeB2Cfe6j6Q8GOkTRuWAc2m5RsYcasW4YEkh0hzxuYXFBCLv7VzJ/+iSfFD90T8+dqCA8L0iQslpaRRy+dudln1Xgz3hZf5J9j37S4HPT5+AQM3wQSIb3Bhpa/VSTYrviig/zhKSR2oQjOnpBgWvwV7uXwbXhGmpgq7Rjt4GFRrVRPM5O6jUU9394HTyicNmW82bF8gV8gt2gmK9bvK2pM/BbDUXZwzsHZFGHdaYORpQ="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
