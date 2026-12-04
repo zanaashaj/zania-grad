@@ -52,6 +52,13 @@ nav a:hover,nav a:focus-visible{background:#ffffff2b;border-color:#fff;outline:n
  nav a{justify-content:center;min-height:48px;font-size:17px}
  .cd{padding-bottom:8px}
 }
+.grp{display:inline-flex;align-items:center;gap:4px;padding:3px;border-radius:99px;background:#ffffff0f;border:1px solid #ffffff22}
+.grp .sub{display:flex;gap:4px}.grp .sub a{min-height:34px;font-size:13.5px;padding:4px 12px;border-color:#c9c9cf66;background:transparent}
+@media(max-width:760px){
+ nav{flex-wrap:nowrap!important}
+ .grp{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px;border-radius:22px}
+ .grp .sub{flex-wrap:wrap;justify-content:center;gap:6px}.grp .sub a{flex:1 1 40%;min-height:42px;font-size:15px;justify-content:center}
+}
 nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;border-color:#fff;font-weight:600}
 /* hero */
 .hero{background:radial-gradient(120% 90% at 70% 20%,#8d1f43 0%,var(--m) 45%,var(--m2) 100%);color:#fff;position:relative;overflow:hidden}
@@ -194,7 +201,12 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   </div>
   <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="sitenav"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="menulbl">Menu</span></button>
   <nav aria-label="Sections" id="sitenav">
-    <a href="#details">Details</a><a href="#story">Her story</a><a href="#reporting">Her reporting</a><a href="#next">What's next</a><a href="#celebrate">Celebrate her</a><a href="#messages">Messages</a><a href="#rsvp">RSVP</a><a href="#visit">Plan your visit</a><a href="#map">Map</a><a href="#guests">Gift details</a><a href="#app" class="cta">Add to your phone</a>
+    <a href="#details">Details</a>
+    <div class="grp"><a href="#story">Her story</a><div class="sub"><a href="#reporting">Her reporting</a><a href="#next">What's next</a></div></div>
+    <a href="#guests">Gift details</a>
+    <div class="grp"><a href="#celebrate">Celebrate her</a><div class="sub"><a href="#messages">Messages</a></div></div>
+    <div class="grp"><a href="#rsvp">RSVP</a><div class="sub"><a href="#visit">Plan your visit</a><a href="#map">Map</a></div></div>
+    <a href="#app" class="cta">Add to your phone</a>
   </nav>
 </header>
 
@@ -317,18 +329,6 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   </div>
 </section>
 
-<section id="messages" class="band maroon">
-  <div class="wrap split">
-    <img class="photo" src="img/family.jpg" alt="Zania in her cap and gown hugging family" width="900" height="1009" style="max-height:480px;object-position:50% 38%">
-    <div>
-      <h2>Messages for Zania</h2>
-      <p class="lead"><b>Can't make it to Houston?</b> You can still be part of her day. Leave Zania a note of congratulations, a favorite memory, a photo, or some advice for what's next. Everyone can read the wall, and you don't need an account to post.</p>
-      <p class="note">Tap the + button on the wall below to add a message or photo. Add your name so Zania knows who it's from.</p>
-    </div>
-  </div>
-  <div class="wrap"><div class="pad"><iframe src="https://padlet.com/embed/s0262296dn2of5cl3zei" title="Messages for Zania" allow="camera;microphone;geolocation;display-capture;clipboard-write" loading="lazy"></iframe></div></div>
-</section>
-
 <section id="next" class="band maroon">
   <div class="wrap">
     <h2>What's next</h2>
@@ -356,6 +356,21 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   </div>
 </section>
 
+<section id="guests" class="band">
+  <div class="wrap card" style="max-width:720px;background:var(--m);color:#fff;border-color:transparent">
+    <h2>Private gift details</h2>
+    <div id="lockbox" class="lock">
+      <p style="margin-top:0">Zania's Zelle and Apple Cash details are password protected. <b>Reach out to Zania for the password.</b></p>
+      <form id="lockf" class="row form" style="max-width:none">
+        <input id="pass" type="password" autocomplete="off" aria-label="Password" placeholder="Password" style="background:#ffffff14;color:#fff;border-color:#ffffff44">
+        <button class="btn">Unlock</button>
+      </form>
+      <p class="err" id="err" role="alert"></p>
+    </div>
+    <div id="private"></div>
+  </div>
+</section>
+
 <section id="celebrate" class="band">
   <div class="wrap">
     <div class="split" style="align-items:center">
@@ -372,7 +387,19 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   </div>
 </section>
 
-<section id="rsvp" class="band" style="padding-top:0">
+<section id="messages" class="band maroon">
+  <div class="wrap split">
+    <img class="photo" src="img/family.jpg" alt="Zania in her cap and gown hugging family" width="900" height="1009" style="max-height:480px;object-position:50% 38%">
+    <div>
+      <h2>Messages for Zania</h2>
+      <p class="lead"><b>Can't make it to Houston?</b> You can still be part of her day. Leave Zania a note of congratulations, a favorite memory, a photo, or some advice for what's next. Everyone can read the wall, and you don't need an account to post.</p>
+      <p class="note">Tap the + button on the wall below to add a message or photo. Add your name so Zania knows who it's from.</p>
+    </div>
+  </div>
+  <div class="wrap"><div class="pad"><iframe src="https://padlet.com/embed/s0262296dn2of5cl3zei" title="Messages for Zania" allow="camera;microphone;geolocation;display-capture;clipboard-write" loading="lazy"></iframe></div></div>
+</section>
+
+<section id="rsvp" class="band">
   <div class="wrap card" style="max-width:720px">
     <h2>RSVP</h2>
     <p class="note" style="margin-top:-.4em">Let us know if you'll be there, want the celebration meal details, or want the livestream link sent to you on graduation day.</p>
@@ -446,21 +473,6 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   </div>
 </section>
 
-<section id="guests" class="band" style="padding-top:0">
-  <div class="wrap card" style="max-width:720px;background:var(--m);color:#fff;border-color:transparent">
-    <h2>Private gift details</h2>
-    <div id="lockbox" class="lock">
-      <p style="margin-top:0">Zania's Zelle and Apple Cash details are password protected. <b>Reach out to Zania for the password.</b></p>
-      <form id="lockf" class="row form" style="max-width:none">
-        <input id="pass" type="password" autocomplete="off" aria-label="Password" placeholder="Password" style="background:#ffffff14;color:#fff;border-color:#ffffff44">
-        <button class="btn">Unlock</button>
-      </form>
-      <p class="err" id="err" role="alert"></p>
-    </div>
-    <div id="private"></div>
-  </div>
-</section>
-
 <section id="app" class="band" style="padding-top:0">
   <div class="wrap card appcard">
     <img src="icon-180.png" alt="" width="72" height="72">
@@ -504,7 +516,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"5uEUDcTrIZirh9DT6VSxVg==","iv":"NP7u0Q0dRaNEmIEK","iter":250000,"ct":"O7gmDu7d7x9fHlG5lvS354WFGpSnLODUQXF/Hr7FN3YbIfsvOon/5fTxqdZCPFKLMYr0yCxivtJrshT0bOdUOZu62UXDeW41CgxaoEe5cJrDDpOvTA3Zbao6q42c4+bkcJINDccJ0nTgyRh0A5WG3qiVAW3g0UJJBuM9a5dxPPaMQc+l10gwyuz2frEOEZs72kbnPrhBY1lYbbqDQGjzGDwL0EhRaNGEjO0GX3AM+ZbVkURNRWfAxtinvFr8vCCyY8Qn3c0lF4BRa9tJjSNgvhOMuUqyWSiIn9JGQaL4yMoyq1iXpHd+bl1LYhKE9ZmxTuWA+A/I643YMrWwSkl5jM0LewKC8BbOA8iKT6GAFhzGiI5N9VThHz8b7LNRw2DjY40Bh2XsiybL/Y4Y6EtYF7iKsxe2r48qpfYhitY9EMXmGi8xkczIcX6eQQMNkq5pmxQTfdwPUCpamCUQ61R0CufUJcGa0/vUhprXutlEZjvk/ErTI9amWNkNkeDr2D9dNUHEvTLzTc4m/SXu6r6jxEvXN+UCCU06XJlk6VcpcWvKZqrdgpx8ziTYGERpDQ4cJykBoHpNuByMx/K+sHGTFB3YIx3gQgFzyPZBqWHAgNCRhxaavoLxixx+j426mwapTVm7hoYbXQUZ/fJlmtI5n7FbCpl60q2nsR71tBVoVY+mzXQYq/KrIpmbgXmr4Tuj12UcglokZIEuGnLhepFsjtAvcho="};
+const ENC = {"salt":"0NtNDmXM/kP7OLgNRkjA8Q==","iv":"pYNWEjDllSfpNNK0","iter":250000,"ct":"RdBvVdgJs6ezjq1kxqbhbYtPQvq+Ia3D0yOLOwshbmvr/cZ8lbBY7WVobBUT2faA57wNvfb4GN78DJUeoA31j8A3p/8TjFtMt1k2tLyw6nHAactt8NscQMzE5iKPxG3qJFgrGNrtSuzp7fC22+cMg1thtxcqculGT5ss9eOtjsHX2Mcp5t+PGgISqjqvjbnDa5e8P/XLaWOeuU3Rfq6Eu5RPkRf7XHaYeLgxAGsYsDvIHJ2dPd7VJ3QhbJiObEd9JqEf6+8Z1NgrB8QOBGqSESXwlzqVlKUHQM/knyCEB/7Xbb0xX7uAhoeT1/4rEtoxsUmddsJf5JopilSWOuqsP+e/2shc2MAPfZi+CJgexFP36f+IWTHDnVZZ4awPW4p+3x0CJkjGRooxC1BYdBaX526Z3wncyxXRI+d6x8Kf/atpqKFKMnHB1ypHpnPSpsX47s3g+2mMnnM4nJfXYliz3zqwGyO6MLU9XWkhDXPqLdApAWABXiISbKrhsqGHR4EYEnZ9mejb3E1MSCAPm6+Kzn21jXdPy3y9QrfF6IbSAXwNJmP7iYWNLDlRWxQc3kRvvaGxUkgd9G4Oy8pDMtx7wcz5U1qkRRZP9NQ+q0pM8hD11XeNA7qYfjaLxO/cQ7jmxEdaUJBPkgB4YYrcjTQ+Xa8q82058SLpMxq5Kf0EQTTAHjdowwPUyHlxjDA+sNGMwnfjkf9c4zEaeCjYR64PPxvR+Ak="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
