@@ -153,6 +153,20 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .lbx,.lbn{position:absolute;border:0;background:#ffffff22;color:#fff;font-size:34px;width:52px;height:52px;border-radius:50%;cursor:pointer;line-height:1}
 .lbx{top:16px;right:16px}.lbp{left:12px}.lbnx{right:12px}.lbn{top:50%;transform:translateY(-50%)}
 @media (prefers-reduced-motion:reduce){.pin{transition:none}}
+.giftband{padding:0 max(5vw,16px);margin-top:-8px;position:relative;z-index:2}
+.giftbox{max-width:860px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px;align-items:center;padding:22px 24px;border-radius:22px;background:linear-gradient(135deg,#f6e7c6,#e6c27a);color:#3b0a1c;box-shadow:0 14px 34px #0003}
+.gb-h{font:700 clamp(22px,2.6vw,28px)/1.15 "Playfair Display",Georgia,serif;margin:0 0 6px}
+.gb-txt p{margin:0;font-size:15px}
+.gb-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.gb-chips button{flex:1 1 0;min-height:44px;border-radius:99px;border:1.5px solid #6d1330;background:#fff8;color:#4a0c20;font:600 16px Jost,sans-serif;cursor:pointer}
+.gb-chips button.on{background:#6d1330;color:#fff}
+.gb-row{display:flex;gap:10px;flex-wrap:wrap}
+.gb-amt{flex:1 1 140px;display:flex;align-items:center;gap:4px;background:#fff;border-radius:99px;padding:0 16px;border:1.5px solid #6d1330}
+.gb-amt span{font-weight:700;color:#6d1330}
+.gb-amt input{border:0;outline:0;width:100%;min-height:44px;font:16px Jost,sans-serif;background:transparent;color:#3b0a1c}
+.gb-go{background:#6d1330!important;color:#fff!important;flex:1 1 170px}
+.gb-err{margin:6px 0 0;min-height:1em;font-size:14px;color:#8a1a3e}
+@media(max-width:700px){.giftbox{grid-template-columns:1fr;gap:14px;padding:20px}.gb-chips{gap:6px}.gb-chips button{font-size:15px;min-height:42px}.gb-row{flex-wrap:nowrap;gap:8px}.gb-amt{flex:1 1 0;padding:0 12px}.gb-go{flex:0 0 auto;padding:0 16px!important;font-size:14px!important}}
 .photo{display:block;width:100%;height:auto;border-radius:18px;object-fit:cover}
 .split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:start}
 @media(max-width:760px){.split{grid-template-columns:1fr}.pf{max-width:300px}}
@@ -281,6 +295,22 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
       <div class="dl-top">Texas Southern University</div>
       <div class="dl-mid"><span>Fall Commencement</span><b>2026</b></div>
     </div></div>
+  </div>
+</section>
+
+<section id="give" class="giftband">
+  <div class="giftbox">
+    <div class="gb-txt"><h2 class="gb-h">Send Zania a graduation gift</h2><p>Choose an amount or type your own. It opens Cash App with the amount filled in for <b>$zania11</b>.</p></div>
+    <form id="giftf" class="gb-form" novalidate>
+      <div class="gb-chips" role="group" aria-label="Quick amounts">
+        <button type="button" data-a="10">$10</button><button type="button" data-a="25">$25</button><button type="button" data-a="50">$50</button><button type="button" data-a="100">$100</button>
+      </div>
+      <div class="gb-row">
+        <label class="gb-amt"><span aria-hidden="true">$</span><input id="giftamt" type="number" inputmode="decimal" min="1" step="1" placeholder="Other amount" aria-label="Gift amount in dollars"></label>
+        <button class="btn gb-go" type="submit">Send on Cash App</button>
+      </div>
+      <p class="gb-err" id="gberr" role="alert"></p>
+    </form>
   </div>
 </section>
 
@@ -562,7 +592,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"YczN/fWt6pg3nt5jInraXA==","iv":"VyF+lqxshIGJWe3O","iter":250000,"ct":"YUdmg+3e5HGGZ8KCoYKOPwOSYmGaYV/s/K2T8DE//zQYN4yGhJG8/WvphUiRUkYnMCNdPDtleNRdaTafwYADuparZ2y87kSnNvYExaruzie1At2q+tyL3cRHe0ft7JOu8inb59oQrBRWb2iSiV/Fxw4R5DVVGFoh9inT3s0auFZjiVXAXduCPkbn5GzmFwWqfCX9sGdXheUXmVuRfYibw7I41ByZk1jHB3LOJLg8aXPh1Nfo2PaMuXCWMU8SvQiqGrBDzYhzXMEEgwP9JfMbB0aKxD/y7uxBQjqXun9s+37XACcNrfkmZpnUfRTYrObcU2FrfMUekkUp0twh7i9RJVCOsKnbJq9xjj4LVqgvHJCfw8NllE5bO1tBOUQT6e/Au8vG8n+qVrXADYfn4LrSaLFTXdByupgrxbbHMIIiE5WjA6B0y+8Hv+CJdCx5gHxRunxnBdUlAgol0MKGxuO+E9eeKn2CR/gd4TF6nT8Dc+9AOAftTxVVy1U9TeGFRdCBux34qdzkYlsLjGzx1OpcqU6J7p+mFr0zLOZ8zRhDmk3YSz9tzQNsC/QqNBMhnH9QEaAkB0YRiGe+iCWI7h6sSYmREDHnAEgJe5nE5VGFZmId2HblwvLh//Y/6JPJqjUS8yMuSTqVziv/z693Nuh+p0p4kLFWNhSU4Dnw4MIMMAXsmfrmm04wJ/X9yWCGoP/0HXWOfN9G8ytYMVjf8Fe3A3W4xR4="};
+const ENC = {"salt":"07fTOtp7QjtK+/57quB6Jw==","iv":"nAXnKDOCOneGsjiL","iter":250000,"ct":"/4TACb4yb3514JGqdOpWvFeJNVQbbgztYhtzUeKOr/37OWl6gK4tYJYscTmKa2naqXNxhfGENtN00dlUTbU/iKqBDqctLC0pXfnks4WXlFF9FshZiB20zyXH/b+EdA+OAY4ymjmNlUiuVcRcfVEBIL/aNDxMXNj0OHNuD41RGqm3iKVu1DMn6a1xJvyca0pKIAmFsCo4xEYlMFwonrmDwB19/jtQOL7mVZz5bnPNhbqFAOSVSXu1wSgFMtPLcCZkM++4aFtPUuDU4E99SHFNck2jjGuLTZgawYy85Gqg7WsCNlc/CqOGnd0nAFslOgC5NLvjz14yNG+8mmPag6TqfC32CYHZKjao8IO/OLTF5k1XZsrhCPL8BiyGg6A8I25q9WJnSNHsMMJ5tKCUpGtXRZAP6U76uRa877nHnWUXqhfEPYkr66pTidlJ4iZVly3C5vqgcx9woyyAA6vX6w7zkyre7FcM9u30bYDzLOlWXJv2OBwvntW5Co4x1150KkOfL7mtDESPxkm7XvtLNtuNfSQfZpWT7OrjCFfcARRocFB/85bpt54oOBjhEKgkqvX7m3ZAnbai7U2qbyGf7+j9UOcv6ifeLWRYVq3EnuzkTDg7/w2qITszeuW7xgtn3yo9JUfm7LXcP83gpxOG+Yb2/M3j/yF6hQS4EiU5WaiXqYD3KoYBHQNDSDG31O0yr85wS/yXZ/R4s/NVSDFpPHCcWTyl0Do="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
@@ -662,6 +692,16 @@ document.addEventListener("click", e => {
 
 document.querySelectorAll(".gt").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const g=b.closest(".grp");const o=!g.classList.contains("open");document.querySelectorAll(".grp.open").forEach(x=>{x.classList.remove("open");x.querySelector(".gt").setAttribute("aria-expanded","false")});if(o){g.classList.add("open");b.setAttribute("aria-expanded","true")}}));
 document.addEventListener("click",e=>{if(!e.target.closest(".grp"))document.querySelectorAll(".grp.open").forEach(x=>x.classList.remove("open"))});
+
+{
+  const f=document.getElementById("giftf"), amt=document.getElementById("giftamt"), err=document.getElementById("gberr");
+  const chips=[...f.querySelectorAll(".gb-chips button")];
+  chips.forEach(c=>c.addEventListener("click",()=>{chips.forEach(x=>x.classList.remove("on"));c.classList.add("on");amt.value=c.dataset.a;err.textContent="";}));
+  amt.addEventListener("input",()=>{chips.forEach(x=>x.classList.toggle("on",x.dataset.a===amt.value));err.textContent="";});
+  f.addEventListener("submit",e=>{e.preventDefault();const v=Math.round(parseFloat(amt.value)*100)/100;
+    const url=(v>0&&isFinite(v))?"https://cash.app/$zania11/"+v:"https://cash.app/$zania11";
+    window.location.href=url;});
+}
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function unlock(pw){
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
