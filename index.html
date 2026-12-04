@@ -148,6 +148,7 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .gm{position:relative;aspect-ratio:16/10;border-radius:16px;overflow:hidden;margin:6px 0 14px;border:2px solid #c9c9cf66}.gm iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .places a.on{background:#ffffff14}
 .pad{margin-top:24px;height:min(80vh,640px);border-radius:18px;overflow:hidden;background:#fff}.pad iframe{width:100%;height:100%;border:0;display:block}
+.otrintro{max-width:760px;margin:0 0 26px;padding:20px 22px;border-left:4px solid var(--m);background:var(--card);border-radius:0 16px 16px 0}.otrintro p{margin:.5em 0 0}.otrintro h3{margin:0}
 .support{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:24px;padding:20px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
 .appcard{display:flex;gap:18px;align-items:flex-start}.appcard>img{flex:none;border-radius:16px}@media(max-width:600px){.appcard{flex-direction:column}}
 .live{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;margin-top:18px}.live iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -269,7 +270,12 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <section id="reporting" class="band" style="padding-top:0">
   <div class="wrap">
     <h2>Her reporting</h2>
-    <p class="lead">Stories from <a href="https://off-the-record.ghost.io/">Off the Record</a>, her publication "for people who read past the headline." Tap any story to read it.</p>
+    <div class="otrintro">
+      <h3>What is Off the Record?</h3>
+      <p>Off the Record is Zania's own website, which she started and runs herself. It's where she publishes her independent reporting: stories she researches, interviews people for, writes and photographs on her own, mostly about Houston and its communities.</p>
+      <p>The stories below are real articles from her site. Tap any one to read the full story on Off the Record, where you can also subscribe to get her new stories by email.</p>
+      <p><a href="https://off-the-record.ghost.io/">Visit Off the Record →</a></p>
+    </div>
     <div class="arts">
 <a class="art feat" href="https://off-the-record.ghost.io/he-started-with-10-four-decades-later-hes-still-feeding-third-ward/"><div class="cover c0"><img src="https://storage.ghost.io/c/75/20/75200448-710a-4aea-b11c-f1f6579cd4fa/content/images/2026/11/Screenshot-2026-11-13-135023.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="tag">Community</span><span class="otr">Off the Record</span></div><div class="ab"><h4>He Started With $10. Four Decades Later, He's Still Feeding Third Ward.</h4><p>Since 1983, Dr. Nickleberry's produce stand has fed Third Ward and supported TSU students.</p><span class="meta">Nov 13, 2026 · Read the story →</span><span class="by">Written by Zania Johnson</span></div></a>
 <a class="art" href="https://off-the-record.ghost.io/i-have-never-not-voted-houston-voters-on-election-day-2026/"><div class="cover c1"><img src="https://storage.ghost.io/c/75/20/75200448-710a-4aea-b11c-f1f6579cd4fa/content/images/2026/11/Screenshot-2026-11-13-135757.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="tag">Election 2026</span><span class="otr">Off the Record</span></div><div class="ab"><h4>“I Have Never Not Voted”: Houston Voters on Election Day 2026</h4><p>Houston voters on West Gray explain why they turned out on the last day of voting.</p><span class="meta">Nov 13, 2026 · Read the story →</span><span class="by">Written by Zania Johnson</span></div></a>
@@ -469,7 +475,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"WelMG4tS/0m9gj1chTm5/g==","iv":"IKy4Sd0g10fOwKfq","iter":250000,"ct":"5fi8SzBrNA8JQ++xiZusc/oJ3Gm8MiDOMpCYGcp8EwpDPTGaG83xMZwCx3ALU9PFA4VBHQKSubYzxOypjI0B0/xWHmHLWSe4e0hTQj4EBtY3nhAzTH0VrF4ebIKkD4O16/Mx8PMOAIO+N0BhpU3alWRLEpsTSgB4VkUwvr561CPZC7kiD8O5Xd5T0d4rxSkQG7XhmGARwKxlqdKu89qrf+9/G7GKeFNF1UA6k6AMmM+RFdZlDN+aPgPxmfWZA+CX9753OhqENOdTvVBl2AZSFtyAoMhpfWhldi2G5+2165/tv+w4A7n2AQ7O4WSNBxveasqefUIHQoOJpVZP6gtOJ4upUOk8+GXO1HGH5TiGbhtURBLhLq/Lgjfj8cu9Laft7l8BrIpvKlqh73PDARFd9oa+roIvq1RZHJ+CgnOMXYs/dNi/tS1ljf1WMmI2y5L2xK6ijn8obdQ011RKKePKwG7EwlDHOwZvtvmhkBq5SeB8GQNZsUWMYS+6WJ2ywTrMvu3GctGkToThCPs7467ME5HIE9q92Nlun3oV5nP1KnuAW4L+8hV1xNy3oaosV4bjnjKrsTMSRUQlC7lYanatoG1p9OS1+2vtSFK2gq/XqVExoLtELJSZ5y/j678zRpb+45qsGZNhnMY643duv0sbVb5BE/R0uKQ/TVKrL99of28IPP6Nfs6PbeaqKnl0lhIxa7rxnVuzwUELcgMX4n5jyM6FaaY="};
+const ENC = {"salt":"4/Op5jWrbf7l0ZXV7X/QPQ==","iv":"3YFCScsELKB6fhaS","iter":250000,"ct":"NQxjewN7rL1GG2r6TRLvEWEhHFVRJcoPQvOC3r8S00pmOeL6cb4VykMHx4UHByVGAg7XysKNSiVn6MG3JhbFjL2GphDWXEoP+TosJPMU9t5sLu3pDwUO+ptclkXz5CpWxRrryi3LNGsbMd3ekJ/sZKnsvKKFQNojVzcAMWz9OEN5jPQG4qDBNFWJWlK/uKcXR27fu27M/kJMSMxb5DdV7qsgfF4TWmNR2EK7U4KYNmR/6Y822UHzwxzVNEE/cuPNkgJAOd4784LtEtYRcoSVxcfMrrJZy/H5ioWRLpcg7+Y9Hpxu7R+TNzsGNnnBBnNhpXv9BvXPfxi8RcYTOcNduP6o7X1SMZI3Qo4EnKcT6H9XSh3A6xgNBvmfL0IEjuG3P7G3+MJSPfiZ6GNRp77k1GnfjrBe0mTCQRLNQNoBVO22ssz4RSkxjtMa5jivhxES38eJ1FiM3RL9tvxwY16X9nowe4DCiQjf44HkN+7bobAzhBcJQ/PrpD95P1Or7v6vd3W/8AQLlFTM1sNaRH0UsySgmEvrQDT4oLpUzirvnNQidMGLBXTSq7v3CsG0J8QvSUeaD+ca1wRwrlraJ8KH8+sJWp6cYj40ueowdChB1HQh7iRGjJiK/3qMAIPKrCfFf/LglSmGoAA3iWSYYwVWJRXxS5/AV2Bi6lBYDVy3FkCFhAhdJlsMi1bunjiRxtXmZnRGafen5dWXab7eYF9rc1Fi+t0="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
