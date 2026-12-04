@@ -64,6 +64,26 @@ nav .grp.t-story{background:#b23a6233;border-color:#e58fae66}nav .t-story a{bord
 nav .t-gift{background:#c99a4a55;border-color:#f0cf8a}
 nav .grp.t-cele{background:#7a3b8c33;border-color:#c79ad866}nav .t-cele a{border-color:#c79ad8aa}nav .t-cele>a{background:#7a3b8c66}
 nav .grp.t-rsvp{background:#2f7a6a33;border-color:#8fd0c066}nav .t-rsvp a{border-color:#8fd0c0aa}nav .t-rsvp>a{background:#2f7a6a66}
+
+/* collapsed groups */
+.grp{position:relative}
+.gt{border:0;background:transparent;color:#fff;font-size:14px;width:30px;min-height:34px;border-radius:99px;cursor:pointer;transition:transform .2s}
+.gt:focus-visible{outline:2px solid var(--acc)}
+.grp .sub{display:none!important}
+@media(min-width:761px){
+ nav{overflow:visible!important}
+ .grp .sub{position:absolute;top:calc(100% + 6px);left:0;z-index:10;flex-direction:column;gap:6px;padding:10px;min-width:190px;border-radius:16px;background:#3a0a1af2;border:1px solid #ffffff33;box-shadow:0 12px 30px #0006}
+ .grp:hover .sub,.grp:focus-within .sub,.grp.open .sub{display:flex!important}
+ .grp .sub a{justify-content:center;font-size:14px;min-height:38px}
+}
+@media(max-width:760px){
+ .grp>a{flex:1}
+ .grp{flex-direction:row!important;flex-wrap:wrap;align-items:center!important}
+ .gt{width:48px;min-height:46px;font-size:18px;background:#ffffff14}
+ .grp .sub{flex-basis:100%}
+ .grp.open .sub{display:flex!important}
+}
+.grp.open .gt{transform:rotate(180deg)}
 nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;border-color:#fff;font-weight:600}
 /* hero */
 .hero{background:radial-gradient(120% 90% at 70% 20%,#8d1f43 0%,var(--m) 45%,var(--m2) 100%);color:#fff;position:relative;overflow:hidden}
@@ -219,10 +239,10 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="sitenav"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="menulbl">Menu</span></button>
   <nav aria-label="Sections" id="sitenav">
     <a href="#details" class="t-details">Details</a>
-    <div class="grp t-story"><a href="#story">Her story</a><div class="sub"><a href="#photos">Photos</a><a href="#reporting">Her reporting</a><a href="#next">What's next</a></div></div>
+    <div class="grp t-story"><a href="#story">Her story</a><button type="button" class="gt" aria-expanded="false" aria-label="More">▾</button><div class="sub"><a href="#photos">Photos</a><a href="#reporting">Her reporting</a><a href="#next">What's next</a></div></div>
     <a href="#guests" class="t-gift">Gift details</a>
-    <div class="grp t-cele"><a href="#celebrate">Celebrate her</a><div class="sub"><a href="#messages">Messages</a></div></div>
-    <div class="grp t-rsvp"><a href="#rsvp">RSVP</a><div class="sub"><a href="#visit">Plan your visit</a><a href="#map">Map</a></div></div>
+    <div class="grp t-cele"><a href="#celebrate">Celebrate her</a><button type="button" class="gt" aria-expanded="false" aria-label="More">▾</button><div class="sub"><a href="#messages">Messages</a></div></div>
+    <div class="grp t-rsvp"><a href="#rsvp">RSVP</a><button type="button" class="gt" aria-expanded="false" aria-label="More">▾</button><div class="sub"><a href="#visit">Plan your visit</a><a href="#map">Map</a></div></div>
     <a href="#app" class="cta">Add to your phone</a>
   </nav>
 </header>
@@ -542,7 +562,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"CQn065SLDjLya7aNPwXGNA==","iv":"1S56qMRH+qNbn+nQ","iter":250000,"ct":"Axl26RydLRX850e+hAG83W6xdpRnUrsX6D8HRvweC1Y77l2+4wUL4wlXalfxDCBji8h6nvn7Zpr9PmsKXeMYVkdg6KpfrC9/pMgfwmvqQV8jGN5e535bMPhgwgwfYr+CWfpAdKtlZrtF7D57jrfGb1eGcfDl+5tSBJKI7oPr8Jayo4HWJcpSDh3obscD4qxW/QT5RrQYkf94SHiANE/3eQ0YFJ40G0xR6Cy0Fq1cTBTn6I5YQX6WZ5zO1DUm+ysJ01304WDVLMXzt8GTBg28qoJo5A27o8qETprYEUv43talfm7n21iXhp5FlVme7a6cT3avmqjCV044UkoDhNOkLHKwsJYtZQOyZ6yGIHGrLGGmimI03Z/8cD0gz0kog5ovk2sbQDhZmO2rqSKMcVAtUyyaMW6ejWzT/HJYm3rS31Ylq8Phd1Hu3f8w4qz2yQidshHG/AwXdKTrOi4agfGJfM7e5kXhro76O9aXROK+aVuN3280Xtw2U8nEbJ5rkk5PuKC1gdDEp3ydLAo4Yc+cIDigl5G2O6sxGllVvTzOJSEZ52GBco8y9zMlGMoUd198ILuTdAS8MyN8II0aUL5TLSh+QENmDAjQdzjJhixA4xugJ5MTSv9OK4UjKRFrbsOMcNLzDZJUpItjpzZDJt+9N7o50Cll5l9K57vnf6Wa5cXe8LpLpqE7E/3iCxsdoiHvKiKu9V0wAnBlOYAHX93uINPBids="};
+const ENC = {"salt":"YczN/fWt6pg3nt5jInraXA==","iv":"VyF+lqxshIGJWe3O","iter":250000,"ct":"YUdmg+3e5HGGZ8KCoYKOPwOSYmGaYV/s/K2T8DE//zQYN4yGhJG8/WvphUiRUkYnMCNdPDtleNRdaTafwYADuparZ2y87kSnNvYExaruzie1At2q+tyL3cRHe0ft7JOu8inb59oQrBRWb2iSiV/Fxw4R5DVVGFoh9inT3s0auFZjiVXAXduCPkbn5GzmFwWqfCX9sGdXheUXmVuRfYibw7I41ByZk1jHB3LOJLg8aXPh1Nfo2PaMuXCWMU8SvQiqGrBDzYhzXMEEgwP9JfMbB0aKxD/y7uxBQjqXun9s+37XACcNrfkmZpnUfRTYrObcU2FrfMUekkUp0twh7i9RJVCOsKnbJq9xjj4LVqgvHJCfw8NllE5bO1tBOUQT6e/Au8vG8n+qVrXADYfn4LrSaLFTXdByupgrxbbHMIIiE5WjA6B0y+8Hv+CJdCx5gHxRunxnBdUlAgol0MKGxuO+E9eeKn2CR/gd4TF6nT8Dc+9AOAftTxVVy1U9TeGFRdCBux34qdzkYlsLjGzx1OpcqU6J7p+mFr0zLOZ8zRhDmk3YSz9tzQNsC/QqNBMhnH9QEaAkB0YRiGe+iCWI7h6sSYmREDHnAEgJe5nE5VGFZmId2HblwvLh//Y/6JPJqjUS8yMuSTqVziv/z693Nuh+p0p4kLFWNhSU4Dnw4MIMMAXsmfrmm04wJ/X9yWCGoP/0HXWOfN9G8ytYMVjf8Fe3A3W4xR4="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
@@ -639,6 +659,9 @@ document.addEventListener("click", e => {
   let sx=0; lb.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
   lb.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx; if(Math.abs(d)>40) show(cur+(d<0?1:-1));});
 }
+
+document.querySelectorAll(".gt").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const g=b.closest(".grp");const o=!g.classList.contains("open");document.querySelectorAll(".grp.open").forEach(x=>{x.classList.remove("open");x.querySelector(".gt").setAttribute("aria-expanded","false")});if(o){g.classList.add("open");b.setAttribute("aria-expanded","true")}}));
+document.addEventListener("click",e=>{if(!e.target.closest(".grp"))document.querySelectorAll(".grp.open").forEach(x=>x.classList.remove("open"))});
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function unlock(pw){
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
