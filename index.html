@@ -70,11 +70,16 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .btn.ghost{background:transparent;color:#fff;border:1px solid #ffffff66;box-shadow:none}
 .btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .btn.sm{min-height:36px;padding:0 14px;font-size:14px}
-.pcol{justify-self:center;width:100%;max-width:400px;display:flex;flex-direction:column;align-items:center}.kick.cap{text-align:center;margin-top:52px;font-size:16px;line-height:1.5}
+.pcol{justify-self:center;width:100%;max-width:400px;display:flex;flex-direction:column;align-items:center}
+.dateline{margin-top:34px;width:100%;color:#f6eef0;text-align:center;font-family:"Playfair Display",Georgia,serif;border-top:3px double #e9dfe2;border-bottom:3px double #e9dfe2;padding:10px 4px}
+.dl-top{font-weight:700;font-size:clamp(15px,1.7vw,18px);letter-spacing:.09em;white-space:nowrap;text-transform:uppercase;line-height:1.2}
+.dl-mid{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px 0;font-style:italic;font-size:16px;color:var(--acc)}
+.dl-mid::before,.dl-mid::after{content:"";flex:1;height:1px;background:#e9dfe280}
+.dl-mid b{font-style:normal;font-weight:700}
+.dl-bot{font-size:12.5px;line-height:1.6;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid #e9dfe280;padding-top:6px;font-family:Jost,sans-serif;font-weight:500}
 .pf{position:relative;margin:0;justify-self:center;width:100%;max-width:400px}
 .pf img{display:block;width:100%;height:auto;aspect-ratio:847/925;object-fit:cover;border-radius:200px 200px 22px 22px;border:6px solid #d9d9e0;box-shadow:0 0 0 2px #8e8e99,0 24px 50px #0006}
 .badge{position:absolute;filter:drop-shadow(0 6px 12px #0006)}.badge.small{width:22%;left:-5%;top:14%}
-.stole{position:absolute;left:-12%;top:0;margin-top:-7.5%;width:124%;z-index:1;pointer-events:none;filter:drop-shadow(0 6px 10px #0005)}
 .seal{position:absolute;z-index:2;width:34%;left:-12%;bottom:-4%;filter:drop-shadow(0 8px 14px #0007)}
 .pf .spark{position:absolute;color:var(--acc);font-size:28px}.s1{top:4%;right:-2%}.s2{top:30%;left:-6%;color:#fff!important;font-size:20px!important}
 .award{display:flex;gap:16px;align-items:center;max-width:560px;margin:0 0 26px;padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,#6d1330,#8d1f43);color:#fff;box-shadow:0 10px 30px #6d133040}
@@ -171,7 +176,7 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .go{font-size:14px;color:var(--acc);white-space:nowrap}
 .note{opacity:.85;font-size:15px}
 footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:8px}.pcol{order:-1;max-width:300px}.kick.cap{margin-top:40px}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:8px}.pcol{order:-1;max-width:320px}}
 @media(max-width:600px){.cd .lbl{flex-basis:100%;text-align:center;font-size:13px}.cd{gap:18px;padding-top:8px}.sched li{grid-template-columns:1fr;gap:2px}.pay li{grid-template-columns:1fr auto}.pay .pl{grid-column:1/-1}}
 </style>
 </head>
@@ -209,18 +214,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
     <div class="pcol"><figure class="pf">
       <img src="img/cover2.jpg" alt="Zania Chisholm-Johnson in a black suit" width="847" height="925">
       
-      <svg class="stole" viewBox="0 0 496 524" aria-hidden="true">
-        <defs>
-          <linearGradient id="sat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2dfe5"/><stop offset=".2" stop-color="#ffffff"/><stop offset=".45" stop-color="#e6e2e9"/><stop offset=".7" stop-color="#ffffff"/><stop offset="1" stop-color="#d4d0d8"/></linearGradient>
-          <clipPath id="sc"><path d="M18 480 L18 230 A230 230 0 0 1 478 230 L478 480 L448 512 L418 480 L418 230 A170 170 0 0 0 78 230 L78 480 L48 512 Z"/></clipPath>
-        </defs>
-        <path d="M18 480 L18 230 A230 230 0 0 1 478 230 L478 480 L448 512 L418 480 L418 230 A170 170 0 0 0 78 230 L78 480 L48 512 Z" fill="url(#sat)"/>
-        <path d="M18 480 L18 230 A230 230 0 0 1 478 230 L478 480 L448 512 L418 480 L418 230 A170 170 0 0 0 78 230 L78 480 L48 512 Z" fill="none" stroke="#7a1a36" stroke-width="9" clip-path="url(#sc)"/>
-        <path d="M18 480 L18 230 A230 230 0 0 1 478 230 L478 480 L448 512 L418 480 L418 230 A170 170 0 0 0 78 230 L78 480 L48 512 Z" fill="none" stroke="#a8455f" stroke-width="15" stroke-opacity=".35" clip-path="url(#sc)"/>
-        <g font-family="'Playfair Display',Georgia,serif" font-style="italic" fill="#7a1a36" text-anchor="middle"><text x="48" y="272" font-size="19" font-weight="700" font-style="normal">TSU</text><text x="48" y="318" font-size="10" >Texas</text><text x="48" y="332" font-size="10" >Southern</text><text x="48" y="346" font-size="10" textLength="50" lengthAdjust="spacingAndGlyphs">University</text><text x="448" y="272" font-size="9" textLength="52" lengthAdjust="spacingAndGlyphs">Communications</text><text x="448" y="286" font-size="9.5" >and</text><text x="448" y="300" font-size="9.5" textLength="50" lengthAdjust="spacingAndGlyphs">Broadcasting</text><text x="448" y="334" font-size="10" >Journalism</text><text x="448" y="348" font-size="10" >Minor</text></g>
-        <path d="M34 284H62M34 360H62M434 314H462" stroke="#7a1a36" stroke-width="1"/>
-        
-      </svg>
+      
       <svg class="seal" viewBox="0 0 120 120" aria-label="Magna Cum Laude" role="img">
         <defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset=".35" stop-color="#e2b65c"/><stop offset=".6" stop-color="#f6dc95"/><stop offset="1" stop-color="#a87a2a"/></linearGradient></defs>
         <polygon points="118.0,60.0 112.8,64.6 117.1,70.1 111.2,73.7 114.5,79.8 108.0,82.4 110.2,89.0 103.4,90.4 104.4,97.3 97.5,97.5 97.3,104.4 90.4,103.4 89.0,110.2 82.4,108.0 79.8,114.5 73.7,111.2 70.1,117.1 64.6,112.8 60.0,118.0 55.4,112.8 49.9,117.1 46.3,111.2 40.2,114.5 37.6,108.0 31.0,110.2 29.6,103.4 22.7,104.4 22.5,97.5 15.6,97.3 16.6,90.4 9.8,89.0 12.0,82.4 5.5,79.8 8.8,73.7 2.9,70.1 7.2,64.6 2.0,60.0 7.2,55.4 2.9,49.9 8.8,46.3 5.5,40.2 12.0,37.6 9.8,31.0 16.6,29.6 15.6,22.7 22.5,22.5 22.7,15.6 29.6,16.6 31.0,9.8 37.6,12.0 40.2,5.5 46.3,8.8 49.9,2.9 55.4,7.2 60.0,2.0 64.6,7.2 70.1,2.9 73.7,8.8 79.8,5.5 82.4,12.0 89.0,9.8 90.4,16.6 97.3,15.6 97.5,22.5 104.4,22.7 103.4,29.6 110.2,31.0 108.0,37.6 114.5,40.2 111.2,46.3 117.1,49.9 112.8,55.4" fill="url(#gd)"/>
@@ -232,7 +226,11 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
       </svg>
       <span class="spark s1">✦</span><span class="spark s2">✦</span>
     </figure>
-    <div class="kick cap">Texas Southern University<br>Fall Commencement 2026</div></div>
+    <div class="dateline">
+      <div class="dl-top">Texas Southern University</div>
+      <div class="dl-mid"><span>Fall Commencement</span><b>2026</b></div>
+      <div class="dl-bot">Communications &amp; Broadcasting<br>Journalism Minor</div>
+    </div></div>
   </div>
 </section>
 
@@ -505,7 +503,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"nrlptHj9Hux+uALF3Fcr3w==","iv":"73LNCUj/b3SN2z6W","iter":250000,"ct":"gPJk59Gbf2qysZMvxMkARGD3mRHFEgh2NhdysZEKVKomSgoObVfDU9AdcIdkWbec6heJvzTh6w9NDyBCRwj3NwmMtpoz4/sNwle8KpC+03cyGtmNmVkYcGLY/DSC4rNjATLpF+aM67ezuFQM7GKovlnGTdA33PdltxvJA1fELae7FOZjma6R/k7Cu5iOx3XH3BcG1fNuWyC5B4zETnVL7W+DYM+zow5ltA6fiRY/o2//PTKGR5Vg8lbblRjkipS36dkaUb5gttD1tOC2Q5xnUTpNVoggqj67DXcd9KIDmmHPRTzffxNAPA0k09Q5+3ZMFTfs8MbXwtA7exYABpjT2HjIK3ag4Nei+lVHEDsV5MaPgIoslR6sKTQ1ogwbesAypNHDdKq7KkrM8aHEP+2GeQ+2HevW5CIj0VnK3UMeQ6uQa4moiCtuSleF/n6CawB2sFke51m+E+YRqd6Svt6SVaahwPZYAea/Vl60QRkAvfP869RUu1JgKDA0/E0tI/YPV5MuNFoGx2YO2k3LesIx93JX+WN6tAmby34j1ZE6wjcijuvofTHcDXtMz1NBvinpMd/3Mg0Mx6mFTEXdP6pcVtAptYNPp/BP3kJiPZRSnOrgidi3dTGG31Zqxh3ZRt71JICCmaW9YGihyuYktCF2opxP/3roxwVyNNQp3nm2OB8B9cVFeL4xmBSh/uEugcdoAg/pT7g0tRvTBsfo4gM/3+R6X9g="};
+const ENC = {"salt":"D4z11HStD77LHn34eJwDPA==","iv":"v6RfnrWXyihFwU8B","iter":250000,"ct":"YBggFKugk+AN8qFrZZQMXY5MPbDyUwEVCZVi+9vxg5SPJX8pSJBQuuMPQBZ0saPonA9H56AllAZV7aJWLl1nz8udQlIVYsiyz58v74MVtg0ekaoy+JQHT1SXAyAvQ8nFCruXu0ez56tm6yK+j6eSK21LmIF8DRtT7Ij7WWvomAt0eCY/Ms6zHXXxKB3+OSh7jxws0Nd6nyNdWTzHMDBCGkG5UbhURMAd1VmzT/OlJHgL0M3LeETo+w4LHDVcNv/yOHAxTCz31Nwz4iWxJTf61vS2Fc2vRdqqE3gSUBIplSRmLTPJHp5NVKUnJsYAQ9y/husGF4bqLlTdHhydzSQ+0yyPD2BjApbOijAQRCkVBx3CG4eKjMybBTDVoFJyIW9EScIXI0wFMNzAOUIEUgo/wIeSatuNXWtTaLCYR/FDRGek4A2cOSM4Hq/YO6hfcWY0KKK0o8EuulMpRPeBT8KTSdczYAWUahXwZhG9bCbfzWJ/W4P2thct+YLDfclOgnlrzdxv3X4ejgKmQTfxvmBhV41tut4ZKQoZs1KBqfa/UqxwYY/Q1e7w7Z2aCsqBqtO5NILOYSs+UJk7FpPDIHwfqK01m0+09mtuRVJRxCBXlz1rSpq9dvixGLuf3eclooKfkzoLRTbsHuPfYYEasp5KOdeZ/1955imIbNFNiiU/HN7lTgHMExVIiu+oPD2X3ro5M6RmRwHsUpEc+IBF/oa/+6gNWRA="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
