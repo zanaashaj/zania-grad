@@ -59,6 +59,11 @@ nav a:hover,nav a:focus-visible{background:#ffffff2b;border-color:#fff;outline:n
  .grp{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px;border-radius:22px}
  .grp .sub{flex-wrap:wrap;justify-content:center;gap:6px}.grp .sub a{flex:1 1 40%;min-height:42px;font-size:15px;justify-content:center}
 }
+nav .t-details{background:#5b6b8c55;border-color:#9fb0d0}
+nav .grp.t-story{background:#b23a6233;border-color:#e58fae66}nav .t-story a{border-color:#e58faeaa}nav .t-story>a{background:#b23a6266}
+nav .t-gift{background:#c99a4a55;border-color:#f0cf8a}
+nav .grp.t-cele{background:#7a3b8c33;border-color:#c79ad866}nav .t-cele a{border-color:#c79ad8aa}nav .t-cele>a{background:#7a3b8c66}
+nav .grp.t-rsvp{background:#2f7a6a33;border-color:#8fd0c066}nav .t-rsvp a{border-color:#8fd0c0aa}nav .t-rsvp>a{background:#2f7a6a66}
 nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;border-color:#fff;font-weight:600}
 /* hero */
 .hero{background:radial-gradient(120% 90% at 70% 20%,#8d1f43 0%,var(--m) 45%,var(--m2) 100%);color:#fff;position:relative;overflow:hidden}
@@ -201,11 +206,11 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   </div>
   <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="sitenav"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="menulbl">Menu</span></button>
   <nav aria-label="Sections" id="sitenav">
-    <a href="#details">Details</a>
-    <div class="grp"><a href="#story">Her story</a><div class="sub"><a href="#reporting">Her reporting</a><a href="#next">What's next</a></div></div>
-    <a href="#guests">Gift details</a>
-    <div class="grp"><a href="#celebrate">Celebrate her</a><div class="sub"><a href="#messages">Messages</a></div></div>
-    <div class="grp"><a href="#rsvp">RSVP</a><div class="sub"><a href="#visit">Plan your visit</a><a href="#map">Map</a></div></div>
+    <a href="#details" class="t-details">Details</a>
+    <div class="grp t-story"><a href="#story">Her story</a><div class="sub"><a href="#reporting">Her reporting</a><a href="#next">What's next</a></div></div>
+    <a href="#guests" class="t-gift">Gift details</a>
+    <div class="grp t-cele"><a href="#celebrate">Celebrate her</a><div class="sub"><a href="#messages">Messages</a></div></div>
+    <div class="grp t-rsvp"><a href="#rsvp">RSVP</a><div class="sub"><a href="#visit">Plan your visit</a><a href="#map">Map</a></div></div>
     <a href="#app" class="cta">Add to your phone</a>
   </nav>
 </header>
@@ -516,7 +521,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"0NtNDmXM/kP7OLgNRkjA8Q==","iv":"pYNWEjDllSfpNNK0","iter":250000,"ct":"RdBvVdgJs6ezjq1kxqbhbYtPQvq+Ia3D0yOLOwshbmvr/cZ8lbBY7WVobBUT2faA57wNvfb4GN78DJUeoA31j8A3p/8TjFtMt1k2tLyw6nHAactt8NscQMzE5iKPxG3qJFgrGNrtSuzp7fC22+cMg1thtxcqculGT5ss9eOtjsHX2Mcp5t+PGgISqjqvjbnDa5e8P/XLaWOeuU3Rfq6Eu5RPkRf7XHaYeLgxAGsYsDvIHJ2dPd7VJ3QhbJiObEd9JqEf6+8Z1NgrB8QOBGqSESXwlzqVlKUHQM/knyCEB/7Xbb0xX7uAhoeT1/4rEtoxsUmddsJf5JopilSWOuqsP+e/2shc2MAPfZi+CJgexFP36f+IWTHDnVZZ4awPW4p+3x0CJkjGRooxC1BYdBaX526Z3wncyxXRI+d6x8Kf/atpqKFKMnHB1ypHpnPSpsX47s3g+2mMnnM4nJfXYliz3zqwGyO6MLU9XWkhDXPqLdApAWABXiISbKrhsqGHR4EYEnZ9mejb3E1MSCAPm6+Kzn21jXdPy3y9QrfF6IbSAXwNJmP7iYWNLDlRWxQc3kRvvaGxUkgd9G4Oy8pDMtx7wcz5U1qkRRZP9NQ+q0pM8hD11XeNA7qYfjaLxO/cQ7jmxEdaUJBPkgB4YYrcjTQ+Xa8q82058SLpMxq5Kf0EQTTAHjdowwPUyHlxjDA+sNGMwnfjkf9c4zEaeCjYR64PPxvR+Ak="};
+const ENC = {"salt":"MWYDrBJbllDMbaOoturn8Q==","iv":"hPgUQtgeVDqiHo/8","iter":250000,"ct":"hbvo491sUAvAOLiPSKNyyP2f4v92ypSj3VR7BiGqtVW08QWoBvWeoNXEL+RTWP1meljnrv3i0fsBSjscedUceNK9kjXifzQ5FXcqDCguGzrRZXUv6CrR+Q/frm9EFzpLTyvgjm63Trq+Dw78Knrs1B4lfIl3nGwiRH69Mf8vWmig9A3if314fXW1jNB5MTT3IGn6lyW5L7X1uIwFRTSk2pBM4EaZr4yzqejBeiJHw0v/QAnKBNan08VQ7CF3SCukPT3YriGcqiPYY6qVpgmJXCCmxPVAeXwgQcJiFCETSnt0zh+VHH7ljl5VuiJJeF0iAsIGnpTTbKOLEzVJzXv+MVkw19qFxSHgXJFZUKAXTRCQyYdJPuKtTyH24s6m99+z7efrzpsfYsCdYOOcLJHMKbBHN/O+4FLEOt3cUqaOPh7LXIb4vJu7ZBbWPJxYTHg8wyjLgnJBPRvpowjHgbKU/adX776bQCby8VcKDyFJ4bOXJXMEQZ28sAwDweJiPe6PeBK17NK52ZOzfkaBVR4/5XNnJzOjfBR3T9+MhmjSS1vEYMztJshTmn6DfgaRcTYbDI2nV51feyCjAxxrhzMmE6/ILZemUHVX+ITySpKYW36OxPuIgoFJHsMsZzv0VBSl1HbA94GoU8TUMEXBuMvx9sdbf7WyADUPoMxqOMv696PCdGDC2jaFnKYZTOI1DGScs4NYosOIYLzYf+/arJ74QAewFI4="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
