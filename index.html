@@ -521,7 +521,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"wCietC/C2miv7ryAl3o3KQ==","iv":"ESua7NfcETf4VrGH","iter":250000,"ct":"s/XydVvjSvwvQe1OkeWQzSRh3XtpJUmD/+GWXWSx4L6q/ch1oCzUiKhfQuZYB41hA4tDIW7pq33WhvANQDhUWgRCXANFZ8JZ/UjkyX/wnAsYAUUNba5HH9cX9P8ZolJarVK124po+0QIi8tVDpIEoe+L9YpdCEne4vWHZI7Di5b60yqftWasaTQvIEbs49yGN3mfaXmbq6ABvsdMreLL3tuICWYSpcuy/AOPjS4iLsRhj2+zDOMIBxSa1BxZcu+OmTEYtZces5E7r+WOHfAuNa8OlvmzDGHzk5KJEfTB7m0Bfm+cqzwjccdLF/pGCuMUBwQfGaiCTXakDg6rJb/924kEhRc/b/RgXHLFEiNqK3EbXA+c2wvwoyXqysZFwXJWS995fsvYkSFk1DJr4w95j8Qi1coIla0NxTlZ269MqE5uHXZ5BPAaKt7banXGhknqFhO6nusLzlozGtCrU/HbN6XHrM4ObHheqa5swz1fwazA/lxVUo4In8NP3aIjqrqm6bXVr6lui8mGFG0WjI/AuP5Rhci4BMQJ+VgM4TLWVKG3TYKirukI/BEZcY8VraIYTmp8rprrjHKxsrBRHKUPX1XE3osr9ecza6VDPFNnbxwpseZ9AQIxEmC7waPZEZrtkFbDcs81Ql22ieFFuauCHiJHCEfYPGxx1SNkc3ByYUBoiAkBmAwZ4E6BHsT3gAVKfVhaiK0scfG4QukXO2uwP6bCbJQ="};
+const ENC = {"salt":"BRluIYNE4BPjkoPR1D2FLg==","iv":"HAkHuu/V1nbijbFB","iter":250000,"ct":"WX2eyWlMIk+hFRQEbPWZ2fw6QlDD4Caru+n/2au89zntXdQWu01e7s7ugtM/xKFmn9Sg16XYZD6LSp8likyCVcILbV6UDos0zp5hoqbVogR2NRn/HqlPqTu1A8esC1PyN18jz7vPlkbdUEgo4OWucXeGvMv/yLcU0KimQ26BJBhxwLw/+IURsrTg9rvFlVVDHMdplJiZwAf5VeivjSJlWhlWaGzF5yR8V/UqL52jr8c9ThPwneR36YX9Mz0EUU8Obaz4GNZ1BwPMe8mHGJfnL0P5O1meX7AAJeD2fT2p0F3Xdm6lBYlBbv9qve0RvFg5SP66qJCe6buyQ0TGrhq/jjK6du8FOBSxkkfNdWc0ZU2igdIn/mReapYGCLURnE1tn6xG4U7gJbKqbmN552nXFZW7imgWx+tuYdoRAJUDNLdE2lkvpW8ORDqtxpQMBTjuINt13L7E0gMEvqxtZ1uhs2lAD1uYSMMshPbFW2/YfStMFKlFeVkl2rUCgpE71G5MQOt0WSL7VfY2OD0bSa2560yoJIRcMl62lTrcP391RKNjkIP4GwBxQ0CjH083n7TdzIMt4skrC1UUgb9ifU+w1hJShi5jfent2mgslzssCsk/aGcUvnLPdhC5vySXRAa/XHeGFHYTEzk9FDGhBMlEHINozpEXM92wUeGXFT2F+22MLdUjU88LGao9x/m1FTO1uiyjWpIDoMwtnCt6CGtvLv5XSOM="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
@@ -535,15 +535,32 @@ function tick(){
 tick(); setInterval(tick, 1000);
 
 function esc(t){return String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+const FORM_URL = "https://formsubmit.co/ajax/" + TO;
+function fallback(out, subject, body){
+  const href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  out.innerHTML = '<b>That didn\'t go through.</b> Tap below to send it by email instead, or copy it and email it to <b>' + TO + '</b>.<pre>' + esc(body) + '</pre><div class="btns"><a class="btn sm" href="' + esc(href) + '">Open email</a><button type="button" class="btn sm" data-copy="' + esc(body) + '">Copy</button></div>';
+}
 function wire(form, subject){
-  form.addEventListener("submit", e => {
+  form.addEventListener("submit", async e => {
     e.preventDefault();
-    const fd = new FormData(form); const lines = [];
-    for (const [k,v] of fd.entries()) if (String(v).trim()) lines.push(k + ": " + v);
+    const fd = new FormData(form); const lines = []; const data = {};
+    for (const [k,v] of fd.entries()) if (String(v).trim()) { lines.push(k + ": " + v); data[k] = String(v); }
     const body = lines.join("\n");
-    const href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-    const out = form.querySelector(".out"); out.hidden = false;
-    out.innerHTML = '<b>Almost done.</b> Tap below to send it by email. If your email app doesn\'t open, copy this and email it to <b>' + TO + '</b>.<pre>' + esc(body) + '</pre><div class="btns"><a class="btn sm" href="' + esc(href) + '">Open email</a><button type="button" class="btn sm" data-copy="' + esc(body) + '">Copy</button></div>';
+    const btn = form.querySelector("button[type=submit], button:not([type])"); const out = form.querySelector(".out");
+    if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+    out.hidden = false; out.textContent = "Sending your RSVP…";
+    try {
+      const r = await fetch(FORM_URL, {method:"POST", headers:{"Content-Type":"application/json", "Accept":"application/json"},
+        body: JSON.stringify(Object.assign({_subject: subject + " from " + (data.Name || "a guest"), _template:"table", _captcha:"false"}, data))});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || j.success === false || j.success === "false") throw new Error(j.message || "failed");
+      out.innerHTML = "<b>Thank you" + (data.Name ? ", " + esc(data.Name.split(" ")[0]) : "") + "!</b> Your RSVP was sent. We can't wait to celebrate with you.";
+      form.reset();
+    } catch (err) {
+      fallback(out, subject, body);
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = "Send RSVP"; }
+    }
   });
 }
 wire($("rsvpf"), "RSVP: Zania's Graduation");
