@@ -71,7 +71,7 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .btn.sm{min-height:36px;padding:0 14px;font-size:14px}
 .pf{position:relative;margin:0;justify-self:center;width:100%;max-width:400px}
-.pf img{display:block;width:100%;height:auto;aspect-ratio:900/1191;object-fit:cover;border-radius:200px 200px 22px 22px;border:6px solid #d9d9e0;box-shadow:0 0 0 2px #8e8e99,0 24px 50px #0006}
+.pf img{display:block;width:100%;height:auto;aspect-ratio:847/1036;object-fit:cover;border-radius:200px 200px 22px 22px;border:6px solid #d9d9e0;box-shadow:0 0 0 2px #8e8e99,0 24px 50px #0006}
 .badge{position:absolute;filter:drop-shadow(0 6px 12px #0006)}.badge.small{width:22%;left:-5%;top:14%}
 .stole{position:absolute;width:23%;left:-7%;top:2%;filter:drop-shadow(4px 8px 10px #0006)}
 .seal{position:absolute;z-index:2;width:34%;left:-12%;bottom:-4%;filter:drop-shadow(0 8px 14px #0007)}
@@ -102,7 +102,7 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 @media (prefers-reduced-motion:reduce){.art{transition:none}}
 .photo{display:block;width:100%;height:auto;border-radius:18px;object-fit:cover}
 .split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:start}
-@media(max-width:760px){.split{grid-template-columns:1fr}.pf{max-width:300px}}
+@media(max-width:760px){.split{grid-template-columns:1fr}.pf{max-width:300px;margin-bottom:56px}}
 
 .spark{animation:tw 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}.spark:nth-of-type(2){animation-delay:1.1s}.spark:nth-of-type(3){animation-delay:2.1s}
 .sparkles span.fall{top:-6%;opacity:.9;animation:rain linear infinite,sway ease-in-out infinite alternate;text-shadow:0 0 6px #fff,0 0 14px #ffe9c8}
@@ -207,7 +207,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
       </div>
     </div>
     <figure class="pf">
-      <img src="img/cover2.jpg" alt="Zania Chisholm-Johnson in a black suit" width="900" height="1191">
+      <img src="img/cover2.jpg" alt="Zania Chisholm-Johnson in a black suit" width="847" height="1036">
       
       <svg class="stole" viewBox="0 0 80 460" aria-hidden="true">
         <defs>
@@ -516,7 +516,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"5OaU+7xPSCN+xwuPXlpIMg==","iv":"8DldVrE9UxY7a9IQ","iter":250000,"ct":"BaXmTM/lrSEjtkktpJbIMOAuS3HpeCK8m4XP7ahb+VVxjcXxtPJU9TVEzW2juTDp9YnmJs/BTNg2qUxOzhwBx8SpGpHXBCajjg2Bd1mpbQpzzwKbrUvK8QGk4mrr9Pp9hyuf3j6EsZpKS/813XAMOAUqunEqYAE5T5bJBaltantJ4ljfyc+eL704PzHOiVs/jNTAgwvtAKj14UnP70EuZ1h9kmz5T3LnXXHVL9IFVFf2ENSC+XqpuomdkEGx+ddPDoFkkDwK3w0wbb16FCRGecl2hTHr7vpCjMR+A1Bvb/rykvNJf41Hu7tlc6BsZ9eIP7ivS8ZcSVey6qEFTSEfTtoG6I8PhdOm0N7hEcxABH91m5eJhEWHK5qeMiuvpwiuC2h3jKTNiMXfU5n66UK0PylRJOMy/i0JgjVH8XEpXpj0U1tfiTEKi5ZiAAEvhxYW9kiWb1Bm0qBwFuciMQ4nMYqfffCauEtfFdiBtB4AU4AXTt0DoGylAiHtTdwazsMdkOT4jk/32B1fVu8n2A454XX69izGVJWVshIkRHC9ZsWWK/1xQ/OHO42/SM3VmJ7Rj1cebezRggYGPWJ2GH/OY+w7Duv8dtUTbC/p1idf3flVkLTi5cKgfk9QtnMY3IaymRjaBIjOu0QQTKlY4eG6nElxANNnwXFdWmgOwP11rnfwPx4mG2/vcsmAGpey1u6qKv0Z8Pf3rB5vwBUBywH9FF0Nz0I="};
+const ENC = {"salt":"VeELH0FGByp7oA2PdVBMYA==","iv":"xl3lesBQxa8G1qEZ","iter":250000,"ct":"Xsxotqv78o4DL8Fd51aZRA2ZCVhHmcn/gN0dwkrlooPApq9Y2Kr8tyGGRpo5su+Bj03lpbuf7U4tNmmCtsGKCS3ofSPNwnvQ6w7q0Bo6y+rbE8egRC84J2guHNbmh66UZjPgCHvlnz2p3WthR4Gms7p5yYkYQGK6fkRSlmDaE88f5Hpz79Ae5VpiJETm4kdTNwCnjpvKv2StnE4ojDSFNkmXG/eMBmJpYZ63mJ4l4LMlNZ9Cdp8hfw3sO43WWFh5PqjJQKTExjIWzuPckW8lDQVe8Ty+0YuMvuMLSsVvx8G9ejH7Pme4VCojlVPBd3YkN/X0pFPN6PezyhBAgPqVawBnSUgN6ReoTEPUHNbu9BF4tiFXNmIT3DaZ5bWnlkgaFFlzHB2vRZCoA6qeEco6cwdG6opDFoshWWe4I6zzMsaJBTHOYwI6CZMnS/kAa9mZo1Z2NjPYGgFCzB9gZhIwxbgfa8HrpItbcki9Oj8ajdP3B9M9NT8Wu7ZjH9qLOn23vM+y8k7fm2cBRb3oFHXQLljocYkKwiyVBK4lY5UjVfGMk8TwgN/rRyItQRGFU011Wt6scCijkNfjf4Got6hWX8mYcVH44Rp+1FU6AlleXzGtn33ac7bG8QfxguTMzLNuMKw43vA3QINck2rXM8SuITgMty+leqrkcoo3eLyAPMln584q1qE7Ns2q4IV06F8ahHDA8nSJb9uTndWzkrhGStPmgGo="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
