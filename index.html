@@ -149,6 +149,7 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .places a.on{background:#ffffff14}
 .pad{margin-top:24px;height:min(80vh,640px);border-radius:18px;overflow:hidden;background:#fff}.pad iframe{width:100%;height:100%;border:0;display:block}
 .otrintro{max-width:760px;margin:0 0 26px;padding:20px 22px;border-left:4px solid var(--m);background:var(--card);border-radius:0 16px 16px 0}.otrintro p{margin:.5em 0 0}.otrintro h3{margin:0}
+.nextlist{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.nextlist li{padding:16px 18px;border-radius:16px;background:#ffffff14;border:1px solid #ffffff2e}.nextlist b{display:block;font:700 19px "Playfair Display",serif;color:#fff}.nextlist span{display:block;margin-top:4px;color:#f0dce2;font-size:15px}
 .support{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:24px;padding:20px 22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
 .appcard{display:flex;gap:18px;align-items:flex-start}.appcard>img{flex:none;border-radius:16px}@media(max-width:600px){.appcard{flex-direction:column}}
 .live{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;margin-top:18px}.live iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -308,7 +309,12 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <section id="next" class="band maroon">
   <div class="wrap">
     <h2>What's next</h2>
-    <p class="lead">After graduation, Zania continues as a Sales Communications Specialist at European Wax Center while she keeps reporting and growing Off the Record.</p>
+    <p class="lead">Diploma in hand, Zania isn't slowing down. She's busy building her portfolio and experience, and she's already a step ahead of the game.</p>
+    <ul class="nextlist">
+      <li><b>European Wax Center</b><span>Continuing as a Sales Communications Specialist</span></li>
+      <li><b>Off the Record</b><span>Still running her own publication and reporting new stories</span></li>
+      <li><b>KTSU</b><span>Continuing to report and upload stories for TSU's radio station</span></li>
+    </ul>
     <div class="grid">
       <img class="photo" src="img/dorm.jpg" alt="Zania smiling at her TSU dorm room door" width="900" height="1200" style="max-height:520px">
       <div class="card">
@@ -475,7 +481,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"8vm6KctCAmgZc5dh0TVO5w==","iv":"1V6jZvjOeXAeoOvR","iter":250000,"ct":"WdviNyGUY+ndAhDryBxqOvFqIREpP4FdpMU8MizkPhsseT7fjIcAxljnmwx8G2ULrb/Zl8AgtMicd12wxYaYN0Mdg/oo+9l0eU3H39ElRoBX2cvoxsihdANcWoCg2P/8Al8uO1IHUGxy1uD+D1lzcEmzwqbuxwIgxXZOV3EqohbC8ahWH2Yv+oSkGJSQmHRs1TBcI0L9e8fzu625dI9TXjqX7TCMp7+2ZGtX3VQLf9xXqR5En3ldMq5Udwf+/MlOpiInkEl33RIs5nEB1F4UVV5JfjX9hI3vDK64u24eXu+2bqzWBA7uTpJ11KHW9CFNoiRiTBpRLGrP8oLW2qQ8cTFN1W1fwjoEcNizCx8Mv0Cno2Z2Ggp4N2UU0MVXlOCCSWpIGY+swKtZOyvwnSDAlq0iFd8aKFt56+updy308r0tZUPughG9Bp2if894WImwrEDs6JtKm4LzQ1QcyW646WjWe+dYwhBa+OPZC160OH7T2r8KrXvlTqvVxM74udVoQPomxNnvAAW6xBjAVyxCaA4henBLLUM9faCSoK421Pw0adM6vMDRPT+U8YXUdqhjVzB6JSE3OUsefecqC6Ihp4/2e9rHg9BrVkkXGTijFNufu+mHJQt25TtAhIGtMei9k59vJ2ZjCFKPZLH1wBQMZ1eODdZ6G9GUHzX6Q3z2Jvjo2SbqbCNI8lgO8Zh+X2GjmFAntsatICJOoIry2RyKyZnfDuU="};
+const ENC = {"salt":"vC8JuFWuS6s+d0BTlgFCpg==","iv":"oKNvg68XgzYKYv0Z","iter":250000,"ct":"LQ9Zt56gaSUwlTQ55uuWvXsi4+La3bwZEG7zh2yApTxrzStQGYbWE2/EGLY3alJQbLdvJ/6FI9e/3OmCZhIhUqARiSAhhj0vivMLXvLc6zjc3e/34PhVbQLwYjIcF3yzKTpXBHRSkHF0+53GtXaq/BJiUZ6f5CQy8nqnpBBuMV/j+oaWAIV11zQwmbUzD1Udbv7krnIQ+IhMvO/+zpeRSCSNuzzJvzy+/g3UC20bZrqzIIjmwYb6kpGcgh8tgWw7S+1kxbG7Pu4cjw5319GCJVLKXILgTfQhyX/N1nH5v7xj8SV9gDmGFLI5zCz6PGW5garE22TVwrOXSm3MuCK9HCzhQoumsyHuCQ3VsnC6tw6Bqz2DFi+PQAl7HlRQU30OnZ4KBTYOKbAiqlsTdeai3cnYusb4VV2WqFPnGe+rUdN3v9JMGqMP+Tcmo/JhfwxihtFu0TdI2DvBGeOZonqbulBjZmLOxpi4Yo+EEQ9znQpRJHEJGETe1/bdoOxEGizVDgMceVyNRV2mP7T2hYoKTji4vq7r6ifkSKeAW4/b2CzsPzzzFU5nEAAwqBWh+RqzFGTPdvD57XnFDXhJV70jvU3ZF6/8UOFerQUOkGa7EfgzFC5QohCdIotM+n21cDc6bK7N4o6acSTHpt+Zd+bTt3EER0Nl7PCJmInLPybUD9YKP+aabD1MC7Br+W1/RPoWIQQpIj1u52rwSkgXlGgHGS5KT+U="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
