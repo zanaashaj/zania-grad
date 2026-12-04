@@ -73,7 +73,8 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .pf{position:relative;margin:0;justify-self:center;width:100%;max-width:400px}
 .pf img{display:block;width:100%;height:auto;aspect-ratio:900/1191;object-fit:cover;border-radius:200px 200px 22px 22px;border:6px solid #d9d9e0;box-shadow:0 0 0 2px #8e8e99,0 24px 50px #0006}
 .badge{position:absolute;filter:drop-shadow(0 6px 12px #0006)}.badge.small{width:22%;left:-5%;top:14%}
-.seal{position:absolute;width:36%;left:-8%;bottom:5%;filter:drop-shadow(0 8px 14px #0007)}
+.stole{position:absolute;width:17%;left:-4%;top:7%;filter:drop-shadow(4px 8px 10px #0006)}
+.seal{position:absolute;z-index:2;width:36%;left:-8%;bottom:5%;filter:drop-shadow(0 8px 14px #0007)}
 .pf .spark{position:absolute;color:var(--acc);font-size:28px}.s1{top:4%;right:-2%}.s2{top:30%;left:-6%;color:#fff!important;font-size:20px!important}
 .award{display:flex;gap:16px;align-items:center;max-width:560px;margin:0 0 26px;padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,#6d1330,#8d1f43);color:#fff;box-shadow:0 10px 30px #6d133040}
 .award .star{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#6d1330;font-size:26px}
@@ -207,11 +208,30 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
     </div>
     <figure class="pf">
       <img src="img/cover2.jpg" alt="Zania Chisholm-Johnson in a black suit" width="900" height="1191">
-      <svg class="badge small" viewBox="0 0 120 120" aria-hidden="true">
-        <defs><linearGradient id="sv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfbfd"/><stop offset=".5" stop-color="#b8b8c1"/><stop offset="1" stop-color="#8e8e99"/></linearGradient></defs>
-        <circle cx="60" cy="60" r="56" fill="url(#sv)"/><circle cx="60" cy="60" r="46" fill="#6d1330" stroke="#eee" stroke-width="2"/>
-        <text x="60" y="52" text-anchor="middle" font-family="Jost,sans-serif" font-weight="600" font-size="10" letter-spacing="2.5" fill="#e8c9a0">CLASS OF</text>
-        <text x="60" y="80" text-anchor="middle" font-family="'Playfair Display',serif" font-weight="700" font-size="27" fill="#fff">2026</text>
+      
+      <svg class="stole" viewBox="0 0 80 460" aria-hidden="true">
+        <defs>
+          <linearGradient id="sat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9d6dc"/><stop offset=".25" stop-color="#fbfafc"/><stop offset=".55" stop-color="#e9e6ec"/><stop offset=".8" stop-color="#ffffff"/><stop offset="1" stop-color="#cfcbd2"/></linearGradient>
+          <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path d="M4 0H76V420L40 456L4 420Z" fill="url(#sat)"/>
+        <path d="M4 0H76V420L40 456L4 420Z" fill="url(#shine)"/>
+        <path d="M8 0V418L40 450L72 418V0" fill="none" stroke="#8a1f3e" stroke-width="3.5"/>
+        <path d="M4 0V420L40 456L76 420V0" fill="none" stroke="#6d1330" stroke-width="2"/>
+        <g font-family="'Playfair Display',Georgia,serif" fill="#7a1a36" text-anchor="middle">
+          <text x="40" y="58" font-size="22" font-weight="700" letter-spacing="1">TSU</text>
+          <path d="M22 70H58" stroke="#7a1a36" stroke-width="1"/>
+          <text x="40" y="104" font-size="8.6" font-style="italic" textLength="58" lengthAdjust="spacingAndGlyphs">Communications</text>
+          <text x="40" y="120" font-size="10" font-style="italic">and</text>
+          <text x="40" y="136" font-size="10" font-style="italic">Broadcasting</text>
+          <path d="M24 156H56" stroke="#7a1a36" stroke-width="1"/>
+          <text x="40" y="184" font-size="10" font-style="italic">Journalism</text>
+          <text x="40" y="200" font-size="10" font-style="italic">Minor</text>
+          <text x="40" y="240" font-size="10" font-style="italic">Texas</text>
+          <text x="40" y="256" font-size="10" font-style="italic">Southern</text>
+          <text x="40" y="272" font-size="10" font-style="italic">University</text>
+        </g>
+        <g fill="#7a1a36"><path d="M40 334C30 326 25 312 25 294M40 334C50 326 55 312 55 294" fill="none" stroke="#7a1a36" stroke-width="1.2"/><ellipse cx="36.0" cy="330.0" rx="2.6" ry="5.5" transform="rotate(-35 36.0 330.0)"/><ellipse cx="31.5" cy="321.0" rx="2.6" ry="5.5" transform="rotate(-41 31.5 321.0)"/><ellipse cx="27.5" cy="312.0" rx="2.6" ry="5.5" transform="rotate(-48 27.5 312.0)"/><ellipse cx="24.4" cy="303.0" rx="2.6" ry="5.5" transform="rotate(-54 24.4 303.0)"/><ellipse cx="22.5" cy="294.0" rx="2.6" ry="5.5" transform="rotate(-60 22.5 294.0)"/><ellipse cx="44.0" cy="330.0" rx="2.6" ry="5.5" transform="rotate(35 44.0 330.0)"/><ellipse cx="48.5" cy="321.0" rx="2.6" ry="5.5" transform="rotate(41 48.5 321.0)"/><ellipse cx="52.5" cy="312.0" rx="2.6" ry="5.5" transform="rotate(48 52.5 312.0)"/><ellipse cx="55.6" cy="303.0" rx="2.6" ry="5.5" transform="rotate(54 55.6 303.0)"/><ellipse cx="57.5" cy="294.0" rx="2.6" ry="5.5" transform="rotate(60 57.5 294.0)"/></g>
       </svg>
       <svg class="seal" viewBox="0 0 120 120" aria-label="Magna Cum Laude" role="img">
         <defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset=".35" stop-color="#e2b65c"/><stop offset=".6" stop-color="#f6dc95"/><stop offset="1" stop-color="#a87a2a"/></linearGradient></defs>
@@ -496,7 +516,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"PB8SW4aSVZ6zQJa3EkYsdA==","iv":"LxFgOJi1SKVNKrI0","iter":250000,"ct":"SkabFSLksf6bgBEwqn3xiN7txKNW6B7bfmEjaX1A/kIBd8zjLczj9jyFg5qwSWiKyvJpLEIBKZozox2dbafO+Yf4FS/57BfY3czAXtw0y521zkoDg0cvrk2008CeyaFVK7l1TVPYhp5RXgjrxGECvGBWqnOOW7UFb3Wggjae7esa8cpVXqE2Rv3t8qOtU0+AukAt1lFVtKPItP04uq0qm+1QVCJTlUFVK4asjliIHveabBYAFAfGGGVsKbRrkOE8JySoIvpf4Y1xIob6iBSpRUEstD+Dv7vKntzS99LMHLv8O8yb2tJ1XTaxcJdzPcv9jW00LA8tZ+7m3rDC5upEe5Q4qpvayejALmECpw422TXhcEAyTlk2h4cSjoxr/ozJXvtOsps0rBLQERoxvFRil3FSmKuiNa/x/BS47cv6J2XuBlSOvPemUev6WrX9gujWflnBNZM8dMx5chktvKWnviU3Mu7MRF5UoZxl6DmjFyn6wH5hsRSgwS01r7PBCulrY2+/2VbLVw9VzAgKwDukuYvEED5ZhzJTldQVqgP/dbz+4FH9lail00g3V+c9obNnj5xZSMwKCgjC1Ux+rdjxeV7NU1t0Krgeh5ZCtYprIAoDMSCdkfdEcjeDn8SAgpcNqPXEAMUH5cinsfjXW9RST+YyQKYNKV4mU4k7XDyKjuYfoBmQ1h7VwpH/AVtzZRFg/6+s0lHOBMUwMEtJbGVALwe4oms="};
+const ENC = {"salt":"ArYmDQniHDaZYCEotbNIag==","iv":"iUE/mhDD9Go4SVo7","iter":250000,"ct":"mYxsNHp15a35jHyKzRhF3zJ9Xk4hES+bQl1LxMyGOZI/Xo2GfKpQbUxz2eRzj6qwuqqQvurg1cyAJmXqLA6tePjCVViL8IKtwsy7hiPOVpBD2XWU8RiEyl/BmsAD5W9oyDwRFfsJTi/zHto3wkluMnP+jfWB6Y+lOdD17M3YUoazDQcwEGFhqXbTx0Ay5xBFj1vlZK1VbEHZIIyxo+//dFGGyKXuWgnx5+Wd39WvcRFqfQpZOf5odkiIvpWUoduQkHeG4xI8SZN3fosfavi+spniuDppYz/5MxHtunIfwfSiMAC09pZX4UkyQBerrjLTLAKNRD34Hgg6KLFNgW2tYlD0hnJyjG8OTELusOyBVzcvXAksej/F1ubNnLE0UySWnsF/0M0s6hZ0KLioLYgfRA7iEUKgXiZAfOcVNaFC0i/vonl86y1a95/k3ScS1Gjlr63wtB1gzB7dxXmwA/EQZ054ZIupHDz84GlvXYz5Sqvi8OG5qNolDKo/K0Q3gwulNodiivmSBQbSlhxTGJ40Fu3Bzgpa13S8UaOU2zKjc+KLt0Qlzgg37oC3/JWb8t6ZercSO3mGVk50oX+ioRU2Vh1Vc9gO+tjk/Ubn3X8ml96J2SoG+A/lEqV8YZCPC3jjQggLoh0kq5dEl1JbwHfJxUnGFF3piscqt0YjXssxiItvkeSICEBiZGZskXIsgiWrhf4It4EFjCQ4xdV5lSr1oFLbZyg="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
