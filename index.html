@@ -37,7 +37,7 @@ html{scroll-padding-top:110px;scroll-behavior:smooth}
 .top{position:sticky;top:0;z-index:5;background:var(--m2);color:#fff;border-bottom:1px solid #ffffff22}
 .cd{display:flex;justify-content:center;align-items:center;gap:clamp(10px,3vw,28px);padding:10px 12px 6px;flex-wrap:wrap}
 .cd .u{text-align:center;min-width:52px}.cd b{display:block;font:700 clamp(22px,4vw,30px)/1 "Playfair Display",serif;color:var(--acc);font-variant-numeric:tabular-nums}
-.cd small{font-size:12px;opacity:.8}.cd .lbl{font-size:14px;opacity:.9}
+.cd small{font-size:12px;opacity:.8}.cd .lbl{font-size:14px;opacity:.95;letter-spacing:.06em;font-weight:600}
 nav{display:flex;gap:8px;flex-wrap:wrap;overflow-x:auto;padding:0 10px 8px;justify-content:safe center}
 nav a{flex:none;display:inline-flex;align-items:center;min-height:40px;color:#fff;text-decoration:none;font-size:15px;font-weight:500;padding:6px 16px;border-radius:99px;border:1.5px solid #c9c9cfaa;background:#ffffff0d}
 nav a:hover,nav a:focus-visible{background:#ffffff2b;border-color:#fff;outline:none}
@@ -174,7 +174,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <body>
 <header class="top">
   <div class="cd" aria-live="polite">
-    <span class="lbl" id="cdl">Until graduation day</span>
+    <span class="lbl" id="cdl">UNTIL GRADUATION DAY</span>
     <div class="u"><b id="d">--</b><small>days</small></div>
     <div class="u"><b id="h">--</b><small>hours</small></div>
     <div class="u"><b id="m">--</b><small>min</small></div>
@@ -481,7 +481,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"IszYRvjfzTkkShyywD/+Mg==","iv":"BIDNTWVNGtIIOnJS","iter":250000,"ct":"qcyXRr9Eq8zhRWtEkbzHAA0IBO762g+Usi1wedGoDWGwP4orsNkqCYog4C9ff6u415p1Z/Yvf5PcRDCPqoWmbQ208bnLeNx3l2i+RaFZ4aOGf9gkUnLJYMc4j1bODeusccOKvqvBDWd7u8WXIujehCzEDggdLqeIAzT51fRLLPX5M7xnKGLpd9NpLAzMaKY03NFH5Tye6XkiSzr5cgZ9r2TJ6nkqpTd4fJhNlfT5FhBZ5BCtcR90XTrpnAt0iXPVBP7W6W0N/iZjeeEDLsaUnALX1NR5ea6J/Q6abo78YrMYEB8Sr++gJsXXlmj4DrxHYEPP+fP+2ergbE4+gwZfm2PIo67hRA/b7fyCgL9Nn75DlFRHhRVr1Ku7ElTRvmQTP0ojQ6r9ITtMtfC4TFICuXpp9/sTwKI3cjEwgK0arIyaVE+sTVSkGhRNXt6pABChGugHeoth82WjozpOTI8WWors3y9nt4C21PLDkliKOJCSZ2if7XYcDhd2CoPNL2463eIlsEDEmL5EAhoCCMHCFhhIck1UbQwIIulN4BNnPMW1Mbw9ESDnrpL58dNlYMv5scEVvGr2gTgPgA3X/8GtSVAKYN8lcwp467ExA+/twkw7Mg4bhl9LVeiic15VyLbjR/am5c4C/BNatsjcIFWrtvNS8Sa8SqC2ogSqj/sxzYPzSIJpjMS/TaY6c30AAcAAkrTcYkRjaw+w8KamgVM+ZqTU/kk="};
+const ENC = {"salt":"e4xAofDDP7MYpHIzmw6QaQ==","iv":"GUfpblpDR31OJtvW","iter":250000,"ct":"LCDuVJqTEpluV77fVGFw3iF3PyB6WBvFpeQaLBOgp9NIpbOcmJB8sPxEjdRVC7syEZpFnnoWfWiQTXxfsSUridvnH+M/27ZLg/dBNnsCoLz7Bit3rOh+6KE+fMCphd3oRuIPD75J4+uLDsn7fYCDQP3/CT8KmHFEhukxWLzOHJUZidOK5kZSuwXO8+M7+q4u/9UI+INHkvwH0PE4fCzI52dFeqbSvnZ5n43e+XK+J8CtDGXRICmdqsbsuDawGTPAafb96MI0swcOwlzvDlcAXxzJklvWvA9ZKd/VihaixliXtqkGgq4C6MDQtQScaWYobw7HnjF0nlKjGOe7JkZmK1+KlNIiQLcwJNh9nuEqPSwpm3J3R1aZd0o3T1RA89PSNOIkYo+hMN/YoCZ6kF0nMTH8O1E5AJAVb2YwlkwsIk862JeJ4xTVYfUCtoxQW/HPHxt84rExuBepiItnZ4He76vYuPe5STBDSNdVVjBM9pLlCdgd0u1OTOoAuPaCAf7pN7Cf//rBKnofpUEZiR1vdj65RCNasLGci3C9Pjz7qRBvnAk5bj9VXR6okQKVjVrEMMXKcrQq6TSJC57vmriMU4rxGrIgsbz7TxAQYGfJbwbzyhBp1oJhPi8SL1OENSiYshjsVsZYmVAL0LbnAhr2/niG+RbJX5LJV94bO+DiyeEclSESZVSD+fAfZLeOsUtQ1PPm/RHUsGHaSjX4Z3o1SHBnzOs="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
