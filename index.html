@@ -72,6 +72,7 @@ nav a.cta{background:linear-gradient(180deg,#f3f3f6,#b9b9c2);color:#4a0c20;borde
 .btn.sm{min-height:36px;padding:0 14px;font-size:14px}
 .pcol{justify-self:center;width:100%;max-width:400px;display:flex;flex-direction:column;align-items:center}
 .dateline{margin-top:34px;width:100%;color:#f6eef0;text-align:center;font-family:"Playfair Display",Georgia,serif;border-top:3px double #e9dfe2;border-bottom:3px double #e9dfe2;padding:10px 4px}
+.dl-name{font-weight:700;font-size:clamp(22px,2.6vw,28px);line-height:1.15;padding-bottom:6px;margin-bottom:6px;border-bottom:1px solid #e9dfe280;white-space:nowrap}
 .dl-top{font-weight:700;font-size:clamp(15px,1.7vw,18px);letter-spacing:.09em;white-space:nowrap;text-transform:uppercase;line-height:1.2}
 .dl-mid{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px 0;font-style:italic;font-size:16px;color:var(--acc)}
 .dl-mid::before,.dl-mid::after{content:"";flex:1;height:1px;background:#e9dfe280}
@@ -227,6 +228,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
       <span class="spark s1">✦</span><span class="spark s2">✦</span>
     </figure>
     <div class="dateline">
+      <div class="dl-name">Zania Chisholm-Johnson</div>
       <div class="dl-top">Texas Southern University</div>
       <div class="dl-mid"><span>Fall Commencement</span><b>2026</b></div>
       <div class="dl-bot">Communications &amp; Broadcasting<br>Journalism Minor</div>
@@ -503,7 +505,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <script>
 {
 const TO = "zaniaandzahdell@gmail.com";
-const ENC = {"salt":"D4z11HStD77LHn34eJwDPA==","iv":"v6RfnrWXyihFwU8B","iter":250000,"ct":"YBggFKugk+AN8qFrZZQMXY5MPbDyUwEVCZVi+9vxg5SPJX8pSJBQuuMPQBZ0saPonA9H56AllAZV7aJWLl1nz8udQlIVYsiyz58v74MVtg0ekaoy+JQHT1SXAyAvQ8nFCruXu0ez56tm6yK+j6eSK21LmIF8DRtT7Ij7WWvomAt0eCY/Ms6zHXXxKB3+OSh7jxws0Nd6nyNdWTzHMDBCGkG5UbhURMAd1VmzT/OlJHgL0M3LeETo+w4LHDVcNv/yOHAxTCz31Nwz4iWxJTf61vS2Fc2vRdqqE3gSUBIplSRmLTPJHp5NVKUnJsYAQ9y/husGF4bqLlTdHhydzSQ+0yyPD2BjApbOijAQRCkVBx3CG4eKjMybBTDVoFJyIW9EScIXI0wFMNzAOUIEUgo/wIeSatuNXWtTaLCYR/FDRGek4A2cOSM4Hq/YO6hfcWY0KKK0o8EuulMpRPeBT8KTSdczYAWUahXwZhG9bCbfzWJ/W4P2thct+YLDfclOgnlrzdxv3X4ejgKmQTfxvmBhV41tut4ZKQoZs1KBqfa/UqxwYY/Q1e7w7Z2aCsqBqtO5NILOYSs+UJk7FpPDIHwfqK01m0+09mtuRVJRxCBXlz1rSpq9dvixGLuf3eclooKfkzoLRTbsHuPfYYEasp5KOdeZ/1955imIbNFNiiU/HN7lTgHMExVIiu+oPD2X3ro5M6RmRwHsUpEc+IBF/oa/+6gNWRA="};
+const ENC = {"salt":"24Q58lRMX5JdYJ7WwBX/pg==","iv":"+9f9IBObz0woOOIq","iter":250000,"ct":"+N1wqQYSudgD8WK8C8TVvQLjWP7Zc19NcNXeg+vAVJk3RKlvvFw8LkLzpkpRSxKh9d3AfdbyU2c8yZqLPkj4PSG8/6zagHGwdsCAYhdlSt4acbyAYTbhcSioVPCmtoMQB/NAcOyXGqffBdEiOns3dBs9VoH0FiFZg0je9Gtk3AqJcEMrO7QsKdryoPTUq3c+uxmp34akKsNsrbbA9SvQjGoPbZxIbN5quD9aZSvP8Pa9zdPxI2KUualfu+RqvFkEq5566OzJUh1NCUKcBTcAyx3X0L+BQnhIv3cjXiB/ww0eX+e5RZUp1Aigmaobis9QIvBaOa4WIlfexdAoCWtgfqeHP48Ng9cj95v6YEewK8vCgIAgd5fDxEeOgFNNZjwvi8zRhrJ8dQkQkL8y7pPVPdzqIUKwpU2cmm2w1taJBCQMrc6gtVPbbRPGyvBrHIvmuuFq7O+FSxhNhmE7lFLE0n+o4Yct0fLW9DeBAAcivjeJWg3lqjPYtE0Mqv3KwDFYb7b6P9VsNjX4MjetBd1/do14UmOdV822K2TFUdroDQmHkQyBPKI9NBPcyTJaKyZIM6HGrsJXrropkNXG0CPQraqrH8S3dHxz5mmXEgAQ2rNgWlrWtEaWwmFkfVc6Ey4LEBJeyIsmJnYL/dAjvKrqXtg617mnazBeXo/LqdBjl1HXry0wt1/qKW8O0P+LbLesXBLrosE0zZUqm0pEwSODPWzhPcw="};
 const target = Date.parse("2026-12-11T09:00:00-06:00");
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
