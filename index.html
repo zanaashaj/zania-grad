@@ -243,6 +243,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
   </div>
   <nav class="ruler" id="ruler" aria-label="Sections">
     <a class="tick major" href="#gradday" data-s="gradday"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Grad Day</span></a>
+    <a class="tick major" href="#vault" data-s="vault"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Photo vault</span></a>
     <a class="tick major" href="#details" data-s="details"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Details</span></a>
     <a class="tick major" href="#story" data-s="story"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Her story</span></a>
     <a class="tick" href="#photos" data-s="photos"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Photos</span></a>
@@ -301,6 +302,25 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
     <h2>Grad Day photos</h2>
     <p class="lead">Friday, December 11, 2026. She walked the stage at Texas Southern University and made it official! Thank you to everyone who came, watched and cheered her on. Tap any photo to see it bigger.</p>
     <div class="pins"><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g01.jpg" alt="Zania on graduation day, photo 1" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g02.jpg" alt="Zania on graduation day, photo 2" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><video src="img/gradday/walk.mp4" poster="img/gradday/walk.jpg" width="720" height="1280" autoplay muted loop playsinline controls preload="metadata" aria-label="Zania walking in at commencement"></video></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn"><img src="img/gradday/g03.jpg" alt="Zania on graduation day, photo 3" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:2deg"><button type="button" class="pbtn"><img src="img/gradday/g04.jpg" alt="Zania on graduation day, photo 4" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn"><img src="img/gradday/g05.jpg" alt="Zania on graduation day, photo 5" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g06.jpg" alt="Zania on graduation day, photo 6" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn"><img src="img/gradday/g07.jpg" alt="Zania on graduation day, photo 7" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g08.jpg" alt="Zania on graduation day, photo 8" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn"><img src="img/gradday/g09.jpg" alt="Zania on graduation day, photo 9" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g10.jpg" alt="Zania on graduation day, photo 10" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g11.jpg" alt="Zania on graduation day, photo 11" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:2deg"><button type="button" class="pbtn"><img src="img/gradday/g12.jpg" alt="Zania on graduation day, photo 12" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn"><img src="img/gradday/g13.jpg" alt="Zania on graduation day, photo 13" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g14.jpg" alt="Zania on graduation day, photo 14" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn"><img src="img/gradday/g15.jpg" alt="Zania on graduation day, photo 15" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g16.jpg" alt="Zania on graduation day, photo 16" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g17.jpg" alt="Zania on graduation day, photo 17" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g18.jpg" alt="Zania on graduation day, photo 18" width="900" height="1200" loading="lazy"></button></figure></div>
+  </div>
+</section>
+
+<section id="vault" class="band maroon">
+  <div class="wrap" style="max-width:720px">
+    <h2>Family photo vault 📸</h2>
+    <p class="lead">Took photos this weekend? Add them to our family folder so everyone can see and download them!</p>
+    <div id="vlock">
+      <p style="margin-top:0">This folder is for family. <b>Enter the family password to open it.</b></p>
+      <form id="vform" class="row form" style="max-width:none">
+        <input id="vpass" type="password" autocomplete="off" aria-label="Family password" placeholder="Family password" style="background:#ffffff14;color:#fff;border-color:#ffffff44">
+        <button class="btn">Open</button>
+      </form>
+      <p class="err" id="verr" role="alert"></p>
+    </div>
+    <div id="vopen" hidden>
+      <p><a class="btn" id="vlink" href="#" target="_blank" rel="noopener">Open the photo folder</a></p>
+      <p class="note">To add photos: open the folder, tap the <b>+</b> button, then <b>Upload</b>, and pick your photos. You may be asked to sign in to Google first. Any Google account works.</p>
+    </div>
   </div>
 </section>
 
@@ -770,6 +790,23 @@ async function unlock(pw){
 function show(html){
   $("private").innerHTML = html; $("lockbox").hidden = true;
   const t = $("travel"); if (t) wire(t, "Travel plans: Zania's Graduation");
+}
+{
+const VENC = {"salt": "AbdVhJ83LYir0HeCYIVx5A==", "iv": "xGAaQsDsjC59Mfw5", "iter": 250000, "ct": "vntMCHWYNEj2uwTrKf6KoiZjGYEerziRgGoB3ILrDaidwjsAF2LuY8TfYHWBcnBi00Oki6Id+xdQi82i77+batoqQlG5riI8KSI89/AEhsLOulBVRInNQg=="};
+const vb = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+async function vunlock(pw){
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]);
+  const k = await crypto.subtle.deriveKey({name:"PBKDF2", salt:vb(VENC.salt), iterations:VENC.iter, hash:"SHA-256"}, key, {name:"AES-GCM", length:256}, false, ["decrypt"]);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM", iv:vb(VENC.iv)}, k, vb(VENC.ct)));
+}
+function vshow(u){ $("vlink").href=u; $("vlock").hidden=true; $("vopen").hidden=false; }
+try { const saved = localStorage.getItem("zvault"); if (saved) vunlock(saved).then(vshow).catch(()=>{}); } catch {}
+$("vform").addEventListener("submit", async e => {
+  e.preventDefault(); $("verr").textContent = "";
+  const pw = $("vpass").value.trim();
+  try { vshow(await vunlock(pw)); try { localStorage.setItem("zvault", pw); } catch {} }
+  catch { $("verr").textContent = "That password didn't work. Ask Zania or family for it."; }
+});
 }
 $("lockf").addEventListener("submit", async e => {
   e.preventDefault(); $("err").textContent = "";
