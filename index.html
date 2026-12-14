@@ -135,6 +135,7 @@ html{scroll-padding-top:110px;scroll-behavior:smooth}
 .pin{break-inside:avoid;margin:0 0 20px;background:#fff;padding:9px 9px 26px;border-radius:3px;box-shadow:0 6px 16px #0003;transform:rotate(var(--r));transition:transform .2s}
 .pin:hover{transform:rotate(0) scale(1.02)}
 .pbtn{display:block;padding:0;border:0;background:none;cursor:zoom-in;width:100%}.pbtn:focus-visible{outline:3px solid #b23a62;outline-offset:3px}
+.pin video{display:block;width:100%;height:auto;border-radius:1px;background:#000}
 .pin img{display:block;width:100%;height:auto;border-radius:1px}
 @media(max-width:600px){.pins{columns:2;column-gap:12px}.pin{padding:6px 6px 18px;margin-bottom:14px}}
 .lb{position:fixed;inset:0;z-index:2000;background:#0b0508ee;display:flex;align-items:center;justify-content:center;padding:20px}
@@ -234,13 +235,14 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
 <body>
 <header class="top">
   <div class="cd" aria-live="polite">
-    <span class="lbl" id="cdl">COUNTDOWN TO GRADUATION DAY</span>
+    <span class="lbl" id="cdl">🎓 OFFICIALLY GRADUATED! 🎉</span>
     <div class="u"><b id="d">--</b><small>days</small></div>
     <div class="u"><b id="h">--</b><small>hours</small></div>
     <div class="u"><b id="m">--</b><small>min</small></div>
     <div class="u"><b id="s">--</b><small>sec</small></div>
   </div>
   <nav class="ruler" id="ruler" aria-label="Sections">
+    <a class="tick major" href="#gradday" data-s="gradday"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Grad Day</span></a>
     <a class="tick major" href="#details" data-s="details"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Details</span></a>
     <a class="tick major" href="#story" data-s="story"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Her story</span></a>
     <a class="tick" href="#photos" data-s="photos"><span class="marks" aria-hidden="true"><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i><i class="mark"></i></span><span class="lbl">Photos</span></a>
@@ -267,7 +269,7 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
       </dl>
       <div class="btns">
         <a class="btn" href="#rsvp">RSVP</a>
-        <a class="btn ghost" href="https://www.youtube.com/live/b1hLnRnE71Y?si=BABLCVgC_eiWaVKa" target="_blank" rel="noopener">Watch live now</a>
+        <a class="btn ghost" href="#gradday">See Grad Day photos</a>
       </div>
     </div>
     <div class="pcol"><figure class="pf">
@@ -291,6 +293,14 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
       <div class="dl-top">Texas Southern University</div>
       <div class="dl-mid"><span>Fall Commencement</span><b>2026</b></div>
     </div></div>
+  </div>
+</section>
+
+<section id="gradday" class="band board">
+  <div class="wrap">
+    <h2>Grad Day photos</h2>
+    <p class="lead">Friday, December 11, 2026. She walked the stage at Texas Southern University and made it official! Thank you to everyone who came, watched and cheered her on. Tap any photo to see it bigger.</p>
+    <div class="pins"><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g01.jpg" alt="Zania on graduation day, photo 1" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g02.jpg" alt="Zania on graduation day, photo 2" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><video src="img/gradday/walk.mp4" poster="img/gradday/walk.jpg" width="720" height="1280" autoplay muted loop playsinline controls preload="metadata" aria-label="Zania walking in at commencement"></video></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn"><img src="img/gradday/g03.jpg" alt="Zania on graduation day, photo 3" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:2deg"><button type="button" class="pbtn"><img src="img/gradday/g04.jpg" alt="Zania on graduation day, photo 4" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn"><img src="img/gradday/g05.jpg" alt="Zania on graduation day, photo 5" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g06.jpg" alt="Zania on graduation day, photo 6" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn"><img src="img/gradday/g07.jpg" alt="Zania on graduation day, photo 7" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g08.jpg" alt="Zania on graduation day, photo 8" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn"><img src="img/gradday/g09.jpg" alt="Zania on graduation day, photo 9" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g10.jpg" alt="Zania on graduation day, photo 10" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g11.jpg" alt="Zania on graduation day, photo 11" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:2deg"><button type="button" class="pbtn"><img src="img/gradday/g12.jpg" alt="Zania on graduation day, photo 12" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1deg"><button type="button" class="pbtn"><img src="img/gradday/g13.jpg" alt="Zania on graduation day, photo 13" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g14.jpg" alt="Zania on graduation day, photo 14" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-2deg"><button type="button" class="pbtn"><img src="img/gradday/g15.jpg" alt="Zania on graduation day, photo 15" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1deg"><button type="button" class="pbtn"><img src="img/gradday/g16.jpg" alt="Zania on graduation day, photo 16" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:-1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g17.jpg" alt="Zania on graduation day, photo 17" width="900" height="1200" loading="lazy"></button></figure><figure class="pin" style="--r:1.5deg"><button type="button" class="pbtn"><img src="img/gradday/g18.jpg" alt="Zania on graduation day, photo 18" width="900" height="1200" loading="lazy"></button></figure></div>
   </div>
 </section>
 
@@ -328,13 +338,13 @@ footer{text-align:center;padding:30px 16px;color:var(--mute);font-size:14px}
         <ul class="plain">
           <li>The arena only allows <b>clear bags</b>.</li>
           <li>Plan to arrive early for parking and seating.</li>
-          <li>Can't make it? <a href="https://www.youtube.com/live/b1hLnRnE71Y?si=BABLCVgC_eiWaVKa" target="_blank" rel="noopener"><b>Watch the ceremony live on YouTube</b></a>.</li>
+          <li>Can't make it? <a href="https://www.youtube.com/live/b1hLnRnE71Y?si=BABLCVgC_eiWaVKa" target="_blank" rel="noopener"><b>Watch the ceremony on YouTube</b></a>.</li>
           <li>Directions, hotels, the family group chat and a map are in <a href="#visit">Plan your visit</a>.</li>
         </ul>
       </div>
     </div>
   </div>
-  <div class="wrap"><div class="card" style="margin-top:22px"><h3>Watch live</h3><p style="margin:0 0 12px">The ceremony is streaming live now on YouTube. Sorry this went up late, we had a server error this morning.</p><p style="margin:0"><a class="btn" href="https://www.youtube.com/live/b1hLnRnE71Y?si=BABLCVgC_eiWaVKa" target="_blank" rel="noopener">Watch live on YouTube</a></p></div></div>
+  <div class="wrap"><div class="card" style="margin-top:22px"><h3>Watch the ceremony</h3><p style="margin:0 0 12px">Missed it? You can still watch the ceremony on YouTube.</p><p style="margin:0"><a class="btn" href="https://www.youtube.com/live/b1hLnRnE71Y?si=BABLCVgC_eiWaVKa" target="_blank" rel="noopener">Watch on YouTube</a></p></div></div>
 </section>
 
 <section id="story" class="band" style="padding-top:0">
@@ -596,7 +606,7 @@ const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2,"0");
 function tick(){
   let ms = target - Date.now();
-  if (ms <= 0){ $("cdl").textContent = "Congratulations, Zania! 🎓"; ["d","h","m","s"].forEach(k=>$(k).textContent="00"); return; }
+  if (ms <= 0){ $("cdl").textContent = "🎓 OFFICIALLY GRADUATED! 🎉"; document.querySelectorAll(".cd .u").forEach(u=>u.hidden=true); return; }
   const s = Math.floor(ms/1000);
   $("d").textContent = Math.floor(s/86400); $("h").textContent = pad(Math.floor(s%86400/3600));
   $("m").textContent = pad(Math.floor(s%3600/60)); $("s").textContent = pad(s%60);
@@ -672,10 +682,10 @@ document.addEventListener("click", e => {
 
 {
   const lb=document.getElementById("lb"), im=document.getElementById("lbimg");
-  const imgs=[...document.querySelectorAll(".pin img")]; let cur=0;
+  let imgs=[], cur=0;
   const show=i=>{cur=(i+imgs.length)%imgs.length; im.src=imgs[cur].src; im.alt=imgs[cur].alt; lb.hidden=false; document.body.style.overflow="hidden";};
   const hide=()=>{lb.hidden=true; document.body.style.overflow="";};
-  document.querySelectorAll(".pbtn").forEach(b=>b.addEventListener("click",()=>show(+b.dataset.i)));
+  document.querySelectorAll(".pins").forEach(g=>{const bs=[...g.querySelectorAll(".pbtn")]; bs.forEach((b,i)=>b.addEventListener("click",()=>{imgs=bs.map(x=>x.querySelector("img")); show(i);}));});
   lb.querySelector(".lbx").addEventListener("click",hide);
   lb.querySelector(".lbp").addEventListener("click",e=>{e.stopPropagation();show(cur-1)});
   lb.querySelector(".lbnx").addEventListener("click",e=>{e.stopPropagation();show(cur+1)});
